@@ -59,9 +59,8 @@ E[t] = ½[P(d=a | z=a) − P(d=a | z=b)] + ½[P(d=b | z=b) − P(d=b | z=a)].
 This is zero when the distribution of decoded outcomes does not depend on the assignment. Within a pair,
 identical decoded outcomes cancel exactly. That is sufficient but not necessary for aggregate
 cancellation. Decoder errors or abstentions that depend on the assignment would bias the score, which
-is why every submission also gets a blind human assessment. Counterbalancing and signed agreement are
-standard tools; the contribution, if there is one, is applying them to behaviour decoded from code
-written over long tasks.
+is why every submission also gets a blind human assessment. Counterbalancing and signed agreement are standard tools. The idea here is to apply them to
+behaviour measured directly from an agent's implementation.
 
 ## What the preliminary work shows, and does not
 

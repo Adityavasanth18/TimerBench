@@ -1,5 +1,7 @@
 # Stage IV — Reconciliation, evidence recovery and instrument validation
 
+> Historical report from December 1–2, 2026. Its findings use the native grading path, and its novelty and study-design conclusions are provisional. For the current research position, see the [brief](../../BRIEF.md), [limitations](../../LIMITATIONS.md) and [publication audit](../../docs/decisions/PUBLICATION_AUDIT.md). The original report below is preserved for traceability.
+
 Investigation date: 1–2 December 2026. Every number below was computed in this stage from public artifacts, unless it is marked *transcribed* (copied from a public web page that the sandbox could not download raw) or *Stage II/III* (carried forward and not re-checked).
 
 ---

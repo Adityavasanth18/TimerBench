@@ -5,9 +5,9 @@ and what would settle it. The decision records in `docs/decisions/` have the ori
 
 ## Nothing has been measured on agents
 
-No model has been run as an experimental subject. Every implementation decoded so far is mine: the
-reference, a second implementation, a third written in a separate session, and 28 synthetic control
-families. All were written with the same AI assistant (Claude). That a decoder reads these correctly
+No model has been run as an experimental subject. All implementations evaluated so far were
+developed as part of this project using the same AI assistant (Claude): the reference, a second
+implementation, a third written in a separate session, and 28 synthetic control families. That a decoder reads these correctly
 says little about code from a model under test, which can fail in ways I did not think to write
 controls for. The proposed pilot and the Phase 0 feasibility study exist to find this out. Their
 assessment is blind, because the decoder cannot check itself.

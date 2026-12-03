@@ -15,7 +15,7 @@ for related work was targeted, not a systematic review, so there may be relevant
 * CodeUpdateArena (Liu et al., 2024). Fictitious API updates for single functions; the closest
   precedent I know of for invented behaviour.
 * Yang et al., ProgramBench, arXiv 2605.03546, §4.1 ("Different-language constraint"). Requiring a
-  different implementation language to block regurgitation of memorised code. Scores did not fall
+  different implementation language to reduce direct reproduction of memorised code. Scores did not fall
   uniformly: the two Claude Opus models dropped, the GPT models rose by 4.2%, and the others stayed
   roughly the same. Python's share of submissions rose from 36% to 51%.
 * Adamczewski et al., MirrorCode, arXiv 2606.30182v2. Varies the fraction of visible tests and tool

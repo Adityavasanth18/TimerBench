@@ -6,7 +6,7 @@ TimerBench is a small research instrument for studying that question. It varies 
 
 ## Motivation
 
-This work began with [GBA Eval](https://github.com/mechanize-work/gba-eval), where agents reconstruct a Game Boy Advance emulator. In a local regrading of a public Grok 4.5 trajectory, the implementation just before its first reference-emulator query scored 47.1 in the native regrade, compared with the published final score of 65.4. It had read two short specification extracts by that point. This could reflect prior knowledge or general engineering competence; the observation alone cannot distinguish them.
+This work began with [GBA Eval](https://github.com/mechanize-work/gba-eval), where agents reconstruct a Game Boy Advance emulator. I reconstructed Grok 4.5's implementation just before its first reference-emulator query. It scored 47.1 in a native regrade, compared with the published final score of 65.4. It had read two short specification extracts by that point. This could reflect prior knowledge or general engineering competence; the observation alone cannot distinguish them.
 
 Rather than infer the source of an implementation from its score, TimerBench changes the target behavior and measures whether the implementation changes with it. The [research brief](BRIEF.md) explains the motivation, related work and proposed study. The [GBA Eval investigation](history/stage4_gba_eval/REPORT.md) records the earlier analysis.
 
@@ -49,7 +49,7 @@ The larger agent study is described in the frozen [feasibility protocol](protoco
 
 ## Reproduction
 
-Python 3.13 and the packages listed in `requirements.txt` were used for the recorded results. The complete workflow requires Linux; episode creation and sandbox tests additionally require root and util-linux (`unshare`, `setpriv`). Use a disposable Linux VM for privileged tests. GitHub upload does not require Linux.
+Python 3.13 and the packages listed in `requirements.txt` were used for the recorded results. The complete workflow requires Linux; episode creation and sandbox tests additionally require root and util-linux (`unshare`, `setpriv`). Use a disposable Linux VM for privileged tests.
 
 ```bash
 python3 -m pip install -r requirements.txt

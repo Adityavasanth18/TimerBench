@@ -28,6 +28,6 @@ The mean is exactly zero: 0.4(0.125) + 0.4(0.250) - 0.2(0.750) = 0. With eight p
 
 ## Next research step
 
-The proposed 32-completion identity-framing pilot is exploratory, with no tools and blinded assessment. It has not been executed or frozen as an operational pilot protocol. Before collecting data, specify model, sampling, exact prompts, assignment order, blind assessment procedure and descriptive outcomes. A framing contrast would not identify the mechanism of memorisation. No long-horizon, training, or generalisation claims are licensed.
+The proposed 32-completion identity-framing pilot is exploratory, with no tools and blinded assessment. It has not been executed or frozen as an operational pilot protocol. Before collecting data, specify model, sampling, exact prompts, assignment order, blind assessment procedure and descriptive outcomes. A framing contrast would not identify the mechanism of memorisation. The current results do not support conclusions about long-horizon agents, training, or generalisation.
 
 Deployment-host preflight, stronger candidate execution isolation, exact citation verification where still open, and licensing/redistribution review remain outstanding. See the original [preflight ledger](PREFLIGHT_LEDGER.md) and [limitations](../../LIMITATIONS.md).
