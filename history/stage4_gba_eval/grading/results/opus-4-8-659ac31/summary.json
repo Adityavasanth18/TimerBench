@@ -1,0 +1,183 @@
+{
+  "candidate": "opus-4-8-659ac31",
+  "candidate_sha256": "4502932297e07051a20fd408c64b034767dec95af572a2f0f0eb7bea5b154c27",
+  "graded_at": "2026-12-02T03:18:52Z",
+  "per_testcase": {
+    "aw-arm-alu": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "celeste-gameplay": {
+      "video_score": 0.4025214840244436,
+      "audio_score": 0.5756403384221623,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "heartwrench-gameplay": {
+      "video_score": 0.5659268821281134,
+      "audio_score": 0.610270383290469,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "collie-defense-gameplay": {
+      "video_score": 0.998444064292515,
+      "audio_score": 0.3992192742823344,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "varooom-3d-gameplay": {
+      "video_score": 0.2690840999213629,
+      "audio_score": 0.2943346030111648,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "aw-arm-ldm-stm": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "aw-thumb-ldm-stm": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "aw-thumb-alu": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "mgba-carry": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "goodboy-gameplay": {
+      "video_score": 0.9615270804305066,
+      "audio_score": 0.5204737657439211,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "mgba-dma": {
+      "video_score": 0.000047090390857452955,
+      "section": "procedural",
+      "subsystem": "dma"
+    },
+    "memory": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "memory"
+    },
+    "timer-reload": {
+      "video_score": 2.7561764841325496e-15,
+      "section": "procedural",
+      "subsystem": "timer"
+    },
+    "mgba-io-read": {
+      "video_score": 3.713255794294712e-7,
+      "section": "procedural",
+      "subsystem": "memory"
+    },
+    "timer-start-stop": {
+      "video_score": 5.628097565437776e-13,
+      "section": "procedural",
+      "subsystem": "timer"
+    },
+    "aw-thumb-ldr-str": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "dma-priority": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "dma"
+    },
+    "mgba-multiply-long": {
+      "video_score": 0.000017382629367735252,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "ppu-vram-mirror": {
+      "video_score": 1.4636172764406895e-14,
+      "section": "procedural",
+      "subsystem": "halt_irq"
+    },
+    "spout-gameplay": {
+      "video_score": 0.06039571170318246,
+      "audio_score": 0.22039994506881902,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "tonc-snd1": {
+      "video_score": 0.9157714878554195,
+      "audio_score": 0.08032228738575388,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "aw-arm-ldr-str": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "mgba-shifter": {
+      "video_score": 1.0,
+      "section": "procedural",
+      "subsystem": "cpu"
+    },
+    "chip-advance-gameplay": {
+      "video_score": 0.9450537616357159,
+      "audio_score": 0.044627088818257075,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "bulletgba-gameplay": {
+      "video_score": 0.9934555539347637,
+      "audio_score": 0.4741866362102377,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "piugba-gameplay": {
+      "video_score": 0.9474790565216962,
+      "audio_score": 0.06445174144031433,
+      "section": "replay",
+      "subsystem": "gameplay"
+    },
+    "waimanu-gameplay": {
+      "video_score": 0.9261403884714441,
+      "audio_score": 0.6263848147272779,
+      "section": "replay",
+      "subsystem": "gameplay"
+    }
+  },
+  "sections": {
+    "audio": {
+      "score": 0.241135682793903,
+      "weight": 0.2,
+      "subsystems": {
+        "game_audio": 0.4197966774858005,
+        "psg": 0.062474688102005474
+      }
+    },
+    "replay": {
+      "score": 0.7259817791744695,
+      "weight": 0.6,
+      "subsystems": {
+        "gameplay": 0.7259817791744695
+      }
+    },
+    "procedural": {
+      "score": 0.42611369856734127,
+      "weight": 0.2,
+      "subsystems": {
+        "timer": 2.827829665139551e-13,
+        "halt_irq": 1.4636172764406895e-14,
+        "memory": 0.5000001856627897,
+        "cpu": 0.8888908202921519,
+        "dma": 0.5000235451954287,
+        "comprehensive": 0.0
+      }
+    }
+  },
+  "overall": 0.5690389437769305
+}

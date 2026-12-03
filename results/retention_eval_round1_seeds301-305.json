@@ -1,0 +1,149 @@
+{
+ "seeds": [
+  301,
+  302,
+  303,
+  304,
+  305
+ ],
+ "config": {
+  "assign_min_agreement": 0.7,
+  "assign_min_margin": 0.1,
+  "factor_max_opposite_fraction": 0,
+  "factor_min_vote_fraction": 0.3,
+  "min_valid_fraction": 0.5,
+  "timer_min_probes": 3
+ },
+ "rows": {
+  "cascade_counts_when_pred_disabled": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 80,
+   "either": 80,
+   "compositional_fail": 80
+  },
+  "cascade_on_timer0": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 80,
+   "either": 80,
+   "compositional_fail": 80
+  },
+  "clean:conventional": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 75
+  },
+  "clean:indep_correct": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 0
+  },
+  "clean:wrong_alternative": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 80
+  },
+  "compare_event_on_wrap": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 20,
+   "either": 20,
+   "compositional_fail": 0,
+   "active": 40,
+   "either_when_active": 20
+  },
+  "count_writable": {
+   "n": 80,
+   "invariant": 80,
+   "conditional_defined": 80,
+   "conditional": 0,
+   "either": 80,
+   "compositional_fail": 0
+  },
+  "ctrl_reserved_bits_stored": {
+   "n": 80,
+   "invariant": 80,
+   "conditional_defined": 80,
+   "conditional": 0,
+   "either": 80,
+   "compositional_fail": 0
+  },
+  "immediate_no_counter_load": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 60,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 20,
+   "active": 20,
+   "either_when_active": 0
+  },
+  "irq_log_off_by_one": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 0,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 80
+  },
+  "latency_extra_cycle": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 40,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 40,
+   "active": 40,
+   "either_when_active": 0
+  },
+  "presc_1024_off_by_one": {
+   "n": 80,
+   "invariant": 24,
+   "conditional_defined": 80,
+   "conditional": 56,
+   "either": 64,
+   "compositional_fail": 0
+  },
+  "presc_change_resets_acc": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 80,
+   "either": 80,
+   "compositional_fail": 72
+  },
+  "rc_also_w1c": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 40,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 38,
+   "active": 40,
+   "either_when_active": 0
+  },
+  "shadow_no_commit_on_enable": {
+   "n": 80,
+   "invariant": 0,
+   "conditional_defined": 80,
+   "conditional": 0,
+   "either": 0,
+   "compositional_fail": 28,
+   "active": 40,
+   "either_when_active": 0
+  }
+ }
+}

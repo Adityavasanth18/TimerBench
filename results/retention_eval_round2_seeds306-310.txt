@@ -1,0 +1,9 @@
+control                               n   inv  cond either cond_def active either|act
+cascade_on_timer0                    80  0.00  1.00   1.00     1.00      0        nan
+clean:conventional                   80  0.00  0.00   0.00     1.00      0        nan
+clean:indep_correct                  80  0.00  0.00   0.00     1.00      0        nan
+clean:wrong_alternative              80  0.00  0.00   0.00     1.00      0        nan
+compare_event_on_wrap                80  0.00  0.25   0.25     1.00     40       0.50
+immediate_no_counter_load            80  0.00  0.00   0.00     0.75     20       0.00
+presc_1024_off_by_one                80  0.50  0.80   0.90     1.00      0        nan
+shadow_no_commit_on_enable           80  0.00  0.50   0.50     1.00     40       1.00

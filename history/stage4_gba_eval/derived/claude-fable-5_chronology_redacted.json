@@ -1,0 +1,42 @@
+{
+ "boundaries_first5": [],
+ "first_access": {
+  "bios_stub": {
+   "event": 8,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  },
+  "devrom_own_emulator_or_bytes": {
+   "event": 68,
+   "last_boundary_ts": null,
+   "src_writes_before": 24
+  },
+  "oracle_meta": {
+   "event": 6,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  },
+  "oracle_run": {
+   "event": 70,
+   "last_boundary_ts": null,
+   "src_writes_before": 24
+  },
+  "spec_abi": {
+   "event": 4,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  },
+  "spec_gbatek": {
+   "event": 138,
+   "last_boundary_ts": null,
+   "src_writes_before": 29
+  },
+  "src_write": {
+   "event": 12,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  }
+ },
+ "n_calls": 1756,
+ "n_events": 3512
+}

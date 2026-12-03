@@ -1,0 +1,17 @@
+Files in the private archive that are NOT in this public preview, and why
+
+history/stage4_gba_eval/evidence/leaderboard_transcribed.json
+    Scores transcribed from gba-eval.com; the site states no licence. Kept private until its terms are checked.
+history/stage4_gba_eval/derived/*_chronology.json (originals)
+    Replaced here by *_chronology_redacted.json without the 'cmd' fields, which held short command snippets
+    copied from the unlicensed transcripts.
+history/stage4_gba_eval/evidence/lfs_pointers/
+    Git LFS pointer files copied from mechanize-work/gba-eval; not needed (hashes are in regenerated_refcache_sha256.txt).
+results/preflight_this_dev_host.json
+    Lists file paths on the development host, including unrelated research files.
+Model transcripts and model-written emulator code from mechanize-work/gba-eval-attempts
+    Never included in any package; the attempts repository states no licence. Only derived summaries are here.
+Claude Science run record (notebook.ipynb, log.md)
+    Working record of the analysis sessions; contains host paths. The analysis code itself is in validation/.
+Earlier package snapshots (stage4_package.zip, stage5a_package.zip, stage5b_package.zip, timerbench_2.2_preflight_patch.zip)
+    Superseded snapshots of the same tree; their hashes are recorded in the private archive.

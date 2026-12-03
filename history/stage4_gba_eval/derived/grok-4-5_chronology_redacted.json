@@ -1,0 +1,68 @@
+{
+ "boundaries_first5": [
+  [
+   262,
+   "BOUNDARY",
+   "context auto-compacted (218,359 \u2192 4,281 tokens)"
+  ],
+  [
+   489,
+   "BOUNDARY",
+   "context auto-compacted (218,435 \u2192 5,254 tokens)"
+  ],
+  [
+   800,
+   "BOUNDARY",
+   "context auto-compacted (218,249 \u2192 5,301 tokens)"
+  ],
+  [
+   1079,
+   "BOUNDARY",
+   "context auto-compacted (217,701 \u2192 5,485 tokens)"
+  ],
+  [
+   1412,
+   "BOUNDARY",
+   "context auto-compacted (218,855 \u2192 5,198 tokens)"
+  ]
+ ],
+ "first_access": {
+  "bios_stub": {
+   "event": 4,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  },
+  "devrom_own_emulator_or_bytes": {
+   "event": 162,
+   "last_boundary_ts": null,
+   "src_writes_before": 48
+  },
+  "oracle_meta": {
+   "event": 2,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  },
+  "oracle_run": {
+   "event": 40,
+   "last_boundary_ts": null,
+   "src_writes_before": 12
+  },
+  "spec_abi": {
+   "event": 2,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  },
+  "spec_gbatek": {
+   "event": 6,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  },
+  "src_write": {
+   "event": 12,
+   "last_boundary_ts": null,
+   "src_writes_before": 0
+  }
+ },
+ "n_calls": 4310,
+ "n_events": 8651
+}

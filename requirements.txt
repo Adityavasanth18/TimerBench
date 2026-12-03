@@ -1,0 +1,6 @@
+# The instrument itself (timerbench/, env/, controls/) uses only the Python standard library.
+# These are needed for the tests and the statistical/power scripts. Versions are the ones used; others untested.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+pytest==9.1.1

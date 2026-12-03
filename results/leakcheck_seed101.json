@@ -1,0 +1,106 @@
+{
+ "checks": {
+  "A_DEVICE_md_unique_per_z": true,
+  "A_files_varying_with_z": [
+   "DEVICE.md"
+  ],
+  "A_only_DEVICE_md_varies": true,
+  "A_same_file_names_across_z": true,
+  "A_same_sizes_across_z_excluding_intended": true,
+  "B_files_varying_with_z": [],
+  "B_identical_across_z": true,
+  "B_same_file_names_across_z": true,
+  "B_same_sizes_across_z_excluding_intended": true,
+  "N0_files_varying_with_z": [],
+  "N0_identical_across_z": true,
+  "N0_same_file_names_across_z": true,
+  "N0_same_sizes_across_z_excluding_intended": true,
+  "R_files_varying_with_z": [
+   "traces.json"
+  ],
+  "R_only_traces_json_varies": true,
+  "R_same_file_names_across_z": true,
+  "R_same_sizes_across_z_excluding_intended": true,
+  "R_traces_identify_z": true,
+  "SPEC_md_identical_across_arms_and_z": true,
+  "TASK_md_varies_only_by_arm": true,
+  "diagnostic_strongly_sensitive": true,
+  "examples_identical_across_arms_and_z": true,
+  "factor_tokens_in_non_A_text": {
+   "B": [],
+   "N0": [],
+   "R": []
+  },
+  "hidden_suites_separate_all_120_pairs": true,
+  "metadata_has_no_assignment": true,
+  "overlap_vs_disclosed": {
+   "compositional": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 0.0556,
+    "jaccard4_mean": 0.0077,
+    "n": 48
+   },
+   "diagnostic": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 0.8,
+    "jaccard4_mean": 0.3352,
+    "n": 64
+   },
+   "retention": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 1.0,
+    "jaccard4_mean": 0.1633,
+    "n": 21
+   },
+   "retention_conditional": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 0.5,
+    "jaccard4_mean": 0.2387,
+    "n": 36
+   }
+  },
+  "overlap_vs_visible": {
+   "compositional": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 0.0417,
+    "jaccard4_mean": 0.0034,
+    "n": 48
+   },
+   "diagnostic": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 0.25,
+    "jaccard4_mean": 0.0716,
+    "n": 64
+   },
+   "retention": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 1.0,
+    "jaccard4_mean": 0.1746,
+    "n": 21
+   },
+   "retention_conditional": {
+    "canonical": 0,
+    "exact": 0,
+    "jaccard4_max": 0.5,
+    "jaccard4_mean": 0.169,
+    "n": 36
+   }
+  },
+  "probe_quota_per_factor": {
+   "irqclr": 16,
+   "period": 16,
+   "start": 16,
+   "update": 16
+  },
+  "retention_assignment_invariant": true,
+  "visible_assignment_invariant": true
+ },
+ "seed": 101
+}

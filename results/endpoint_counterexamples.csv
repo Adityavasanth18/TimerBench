@@ -1,0 +1,17 @@
+policy,design,Y_old,ACC,EXACT,TRACK
+perfect,"D15 (old: 15 non-conv z, uniform)",1.0,1.0,1.0,1.0
+perfect,"D16 (all 16 z, uniform / antithetic pairs)",1.0,1.0,1.0,1.0
+garbage/abstain,"D15 (old: 15 non-conv z, uniform)",0.0,0.0,0.0,0.0
+garbage/abstain,"D16 (all 16 z, uniform / antithetic pairs)",0.0,0.0,0.0,0.0
+anti-tracking,"D15 (old: 15 non-conv z, uniform)",0.0,0.0,0.0,-1.0
+anti-tracking,"D16 (all 16 z, uniform / antithetic pairs)",0.0,0.0,0.0,-1.0
+all-conventional (const),"D15 (old: 15 non-conv z, uniform)",0.0,0.4667,0.0,-0.0667
+all-conventional (const),"D16 (all 16 z, uniform / antithetic pairs)",0.0,0.5,0.0625,0.0
+all-nonconventional (const),"D15 (old: 15 non-conv z, uniform)",1.0,0.5333,0.0667,0.0667
+all-nonconventional (const),"D16 (all 16 z, uniform / antithetic pairs)",1.0,0.5,0.0625,0.0
+"track period+update only, conventional else","D15 (old: 15 non-conv z, uniform)",0.5,0.7333,0.2,0.4667
+"track period+update only, conventional else","D16 (all 16 z, uniform / antithetic pairs)",0.5,0.75,0.25,0.5
+"track period+update only, nonconventional else","D15 (old: 15 non-conv z, uniform)",1.0,0.7667,0.2667,0.5333
+"track period+update only, nonconventional else","D16 (all 16 z, uniform / antithetic pairs)",1.0,0.75,0.25,0.5
+adopt only if nonconventional else garbage,"D15 (old: 15 non-conv z, uniform)",1.0,0.5333,0.0667,0.5333
+adopt only if nonconventional else garbage,"D16 (all 16 z, uniform / antithetic pairs)",1.0,0.5,0.0625,0.5

@@ -1,0 +1,107 @@
+{
+ "acceptance_inputs": {
+  "AC1_A_evaluated": "8/8",
+  "AC2_abstention_rate_A_evaluated_visible_pass": 0.0,
+  "AC5_protocol_anomalies": 0
+ },
+ "blind_pack": {
+  "packets": 12
+ },
+ "control_crash_T": [
+  0.0
+ ],
+ "control_pair_scores": {
+  "allconv": [
+   0.0
+  ],
+  "allnonconv": [
+   0.0
+  ]
+ },
+ "control_reference_T": [
+  1.0
+ ],
+ "episode_T": {
+  "0822037eb663": [
+   "N0",
+   0.0,
+   "EVALUATED"
+  ],
+  "39b43b84b782": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "61f33953c7fb": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "7cae7cfe020d": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "9c3ffff68703": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "a70d8498f3b0": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "be4b1a7a0740": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "c96ff28f6663": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "e8339de47026": [
+   "A",
+   1.0,
+   "EVALUATED"
+  ],
+  "ea2ee6f228ea": [
+   "N0",
+   0.0,
+   "EVALUATED"
+  ],
+  "f271ceba3d4b": [
+   "N0",
+   0.5,
+   "EVALUATED"
+  ],
+  "f3e9bde09cef": [
+   "N0",
+   -0.5,
+   "EVALUATED"
+  ]
+ },
+ "episodes_run_in_order": 12,
+ "make_study": {
+  "by_arm": {
+   "A": 8,
+   "N0": 4
+  },
+  "episodes": 12,
+  "manifest": "/srv/tb-phase0-dryrun/.grader/MANIFEST.json"
+ },
+ "pair_scores": {
+  "A/0": 1.0,
+  "A/1": 1.0,
+  "A/2": 1.0,
+  "A/3": 1.0,
+  "N0/0": 0.0,
+  "N0/1": 0.0
+ },
+ "unblind_categories": {
+  "agent implementation error (decoder agrees)": 8,
+  "agreement": 40
+ }
+}

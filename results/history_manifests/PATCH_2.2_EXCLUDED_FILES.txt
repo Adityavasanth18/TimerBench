@@ -1,0 +1,5 @@
+Excluded from the 2.2 patch zip (large, unchanged); obtain from the Stage V-B package:
+8d211bc448cdec041821717dc39e8fe0dbd3d79295f2c7da52b8e2a6bc1fd803  results/failed_checks/raw_cal_INVALID_stale_bytecode.jsonl  unchanged since Stage V-B package
+1add88321714315ac0f368f8ffe800b1b7c2e481ba429cc5bbd420f79ca67e67  results/raw_cal.jsonl  unchanged since Stage V-B package
+e5ff3b659e2ffc4a43145546633361af45e7b7e11c2171b3f80b81cf1cdb1fda  results/raw_eval.jsonl  unchanged since Stage V-B package
+4be66ef5270b9a502276918189502ea5f72af44948169029f058cb78239be908  results/raw_eval2.jsonl  unchanged since Stage V-B package

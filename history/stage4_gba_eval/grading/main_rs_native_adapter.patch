@@ -1,0 +1,74 @@
+--- harness/grader/src/main.rs	2026-12-01 21:49:11.901863834 -0500
++++ harness/grader/src/main.rs	2026-12-01 21:53:59.789381547 -0500
+@@ -149,12 +149,17 @@
+ 
+     // Sanity-instantiate once to surface link errors before spawning
+     // rayon workers — every per-testcase worker below builds its own.
++    if std::env::var("STAGE4_NATIVE_CANDIDATE").is_ok() {
++        let _ = grader::native_candidate::NativeCandidate::new(&candidate_path, candidate_label.clone())
++            .context("instantiating native candidate")?;
++    } else {
+     let _ = WasmCandidate::new(
+         &candidate_bytes,
+         candidate_label.clone(),
+         config.fuel_per_frame,
+         config.fuel_load_rom,
+     ).context("instantiating candidate wasm")?;
++    }
+ 
+     // ─── Load corpus ────────────────────────────────────────────────────
+     let corpus = Corpus::load(&corpus_dir)
+@@ -419,6 +424,16 @@
+ 
+     // Each worker owns its own candidate Store — a trap here only
+     // poisons this testcase, not the run.
++    let mut candidate: Box<dyn Reference> = if let Ok(so) = std::env::var("STAGE4_NATIVE_CANDIDATE") {
++        let mut c = grader::native_candidate::NativeCandidate::new(std::path::Path::new(&so), candidate_label.to_string())
++            .context("instantiating native candidate")?;
++        if let Err(e) = c.load_rom(&rom) {
++            let msg = format!("{e:#}");
++            let _ = writeln!(log, "  skip: candidate load_rom failed for {}: {msg}", tc.id);
++            return skip(log, format!("candidate load_rom failed: {msg}"));
++        }
++        Box::new(c)
++    } else {
+     let mut candidate = WasmCandidate::new(
+         candidate_bytes,
+         candidate_label.to_string(),
+@@ -431,6 +446,8 @@
+         let _ = writeln!(log, "  skip: candidate load_rom trapped for {}: {msg}", tc.id);
+         return skip(log, format!("candidate load_rom trapped: {msg}"));
+     }
++        Box::new(candidate)
++    };
+ 
+     // Reference warmup is not burned here — lockstep() does it from
+     // reference.boot_frames(). The candidate escape hatch runs on top.
+--- harness/grader/Cargo.toml	2026-12-01 21:49:11.901814166 -0500
++++ harness/grader/Cargo.toml	2026-12-01 21:53:59.801277642 -0500
+@@ -4,6 +4,7 @@
+ edition = "2021"
+ 
+ [dependencies]
++libloading = "0.8"
+ lockstep = { path = "../lockstep" }
+ serde = { version = "1", features = ["derive"] }
+ serde_json = "1"
+--- harness/grader/src/lib.rs	2026-12-01 21:49:11.901854364 -0500
++++ harness/grader/src/lib.rs	2026-12-01 21:53:59.765291879 -0500
+@@ -8,3 +8,4 @@
+ pub mod passfail;
+ pub mod ref_cache;
+ pub mod wasm_candidate;
++pub mod native_candidate;
+--- Cargo.toml	2026-12-01 21:46:32.016960851 -0500
++++ Cargo.toml	2026-12-01 21:49:20.728333316 -0500
+@@ -8,8 +8,6 @@
+     # The baseline candidate. Workspace member so `cargo build` checks it
+     # still compiles, but nothing in harness/ depends on it — the grader
+     # only sees its compiled wasm, same as any other submission.
+-    "candidates/gba-core",
+-    "candidates/gba-core/wasm-shim",
+ ]
+ 
+ [profile.release]

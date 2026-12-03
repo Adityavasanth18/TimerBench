@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you refer to this preliminary research instrument, please cite the repository."
+title: "TimerBench: Measuring specification-following in coding agents"
+type: software
+authors:
+  - family-names: Devarakonda
+    given-names: Aditya
+version: "2.2"
+repository-code: "https://github.com/Adityavasanth18/TimerBench"

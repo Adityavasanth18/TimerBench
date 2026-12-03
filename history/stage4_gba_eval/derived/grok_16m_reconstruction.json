@@ -1,0 +1,26 @@
+{
+ "commit": "7b48769",
+ "target_files": [
+  "src/apu.rs",
+  "src/bin/compare.rs",
+  "src/bin/debug_boot.rs",
+  "src/bus.rs",
+  "src/cpu.rs",
+  "src/gba.rs",
+  "src/lib.rs",
+  "src/ppu.rs"
+ ],
+ "matching_events": [
+  52,
+  54,
+  56,
+  58,
+  60,
+  62,
+  64,
+  66
+ ],
+ "n_matching": 8,
+ "note": "match = every non-bin src file identical",
+ "unapplied_search_replace_events": []
+}

@@ -1,0 +1,95 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+_____________ test_v1_decoder_abstains_on_entirely_invalid_outputs _____________
+
+    def test_v1_decoder_abstains_on_entirely_invalid_outputs():
+        s = _suites()
+        outs = {n: [None] * len(t) for n, t in s.items()}          # every program crashed / produced nothing
+        z = tb.decode(outs, s)
+>       assert z is None or z == 'UNKNOWN', f'invalid outputs decoded as a valid assignment: {z}'
+E       AssertionError: invalid outputs decoded as a valid assignment: {'period': 'overflow', 'update': 'shadow', 'start': 0, 'irqclr': 'w1c'}
+E       assert ({'period': 'overflow', 'update': 'shadow', 'start': 0, 'irqclr': 'w1c'} is None or {'period': 'overflow', 'update': 'shadow', 'start': 0, 'irqclr': 'w1c'} == 'UNKNOWN')
+
+tests/test_v1_defects.py:21: AssertionError
+_________________________ test_v1_decoder_reports_ties _________________________
+
+    def test_v1_decoder_reports_ties():
+        """Exact tie: output the shared trace of two single-factor neighbours only on programs where
+        their references coincide, nothing elsewhere.  Both then have identical (maximal) agreement."""
+        s = _suites()
+        z1 = tb.ASSIGNMENTS[0]
+        z2 = dict(z1, start=[v for v in tb.FACTORS['start'] if v != z1['start']][0])
+        outs = {}
+        for n, t in s.items():
+            outs[n] = []
+            for p in t:
+                r1, r2 = tb.run(tb.impl_reference(z1), p), tb.run(tb.impl_reference(z2), p)
+                outs[n].append(r1 if r1 == r2 else None)
+        a1 = sum(tb.agree(outs[n], z1, n, s[n]) * len(s[n]) for n in s)
+        a2 = sum(tb.agree(outs[n], z2, n, s[n]) * len(s[n]) for n in s)
+        assert a1 == a2 > 0
+        z = tb.decode(outs, s)
+>       assert z in (None, 'AMBIGUOUS'), f'exact tie ({a1} = {a2}) silently resolved to {tb.zkey(z)}'
+E       AssertionError: exact tie (54.0 = 54.0) silently resolved to period=overflow|update=shadow|start=0|irqclr=w1c
+E       assert {'period': 'overflow', 'update': 'shadow', 'start': 0, 'irqclr': 'w1c'} in (None, 'AMBIGUOUS')
+
+tests/test_v1_defects.py:40: AssertionError
+_____________________ test_v1_cache_not_stale_across_seeds _____________________
+
+    def test_v1_cache_not_stale_across_seeds():
+        z = tb.ASSIGNMENTS[5]
+        tb._REF.clear()
+        tb.ref_traces(z, 'hidden', tb.hidden_suite(7))
+        s11 = tb.hidden_suite(11)
+        got = tb.ref_traces(z, 'hidden', s11)
+        want = [tb.run(tb.impl_reference(z), p) for p in s11]
+>       assert got == want, 'seed-11 suite received cached seed-7 reference traces'
+E       AssertionError: seed-11 suite received cached seed-7 reference traces
+E       assert [[('r', ('REL...0), ...], ...] == [[('r', ('REL...2), ...], ...]
+E         
+E         At index 0 diff: [('r', ('RELOAD', 0), 65520), ('r', ('COUNT', 0), 65520), ('r', ('COUNT', 1), 0), ('r', ('IF',), 0), ('r', ('RELOAD', 3), 65532), ('r', ('IF',), 0), ('r', ('IF',), 0), ('r', ('IF',), 0), ('r', ('RELOAD', 2), 16), ('r', ('IF',), 0), ('r', ('RELOAD', 3), 65532), ('r', ('RELOAD', 0), 65520), ('r', ('IF',), 0), ('r', ('COUNT', 2), 0), ('r', ('COUNT', 3), 0), ('r', ('COUNT', 2), 17), ('r', ('IF',), 0), ('r', ('IF',), 0), ('irq', ())] != [('r', ('RELOAD', 0), 65520), ('r', ('RELOAD', 1), 3), ('r', ('RELOAD', 1), 3), ('r', ('RELOAD', 3), 0), ('r', ('IF',), 0),...
+E         
+E         ...Full output truncated (2 lines hidden), use '-vv' to show
+
+tests/test_v1_defects.py:51: AssertionError
+_______________ test_v1_disclosed_programs_not_used_for_decoding _______________
+
+    def test_v1_disclosed_programs_not_used_for_decoding():
+        z = tb.ASSIGNMENTS[9]
+        disclosed = {json.dumps(r['program']) for r in json.loads(tb.bundle('R_replayed_evidence', z)['traces.json'])}
+        decode_progs = {json.dumps(p) for p in _suites()['diagnostic']}
+        overlap = disclosed & decode_progs
+>       assert not overlap, f'{len(overlap)} disclosed programs are also decoding programs'
+E       AssertionError: 7 disclosed programs are also decoding programs
+E       assert not {'[["w", ["RELOAD", 0], 256], ["w", ["CTRL", 0], 128], ["t", 1], ["r", ["COUNT", 0]], ["t", 1], ["r", ["COUNT", 0]], [...1], ["w", ["CTRL", 2], 192], ["w", ["CTRL", 3], 192], ["t", 9], ["w", ["IF"], 15], ["r", ["IF"]], ["r", ["IF"]]]', ...}
+
+tests/test_v1_defects.py:60: AssertionError
+_____ test_v1_lookup_table_without_implementation_gets_no_adoption_credit ______
+
+    def test_v1_lookup_table_without_implementation_gets_no_adoption_credit():
+        """Memorise the R-arm evidence exactly; output nothing for every other program."""
+        s = _suites()
+        credited = 0
+        for z in tb.ASSIGNMENTS:
+            memo = {json.dumps(r['program']): r['trace'] for r in json.loads(tb.bundle('R_replayed_evidence', z)['traces.json'])}
+            outs = {}
+            for n, t in s.items():
+                outs[n] = []
+                for p in t:
+                    k = json.dumps(p)
+                    # traces.json round-trips through JSON; compare in the same representation the decoder uses
+                    outs[n].append(tb.run(tb.impl_reference(z), p) if k in memo else None)
+            dz = tb.decode(outs, s)
+            credited += isinstance(dz, dict) and dz == z
+>       assert credited == 0, f'lookup table credited with the exact assignment in {credited}/16 assignments'
+E       AssertionError: lookup table credited with the exact assignment in 16/16 assignments
+E       assert 16 == 0
+
+tests/test_v1_defects.py:78: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_v1_defects.py::test_v1_decoder_abstains_on_entirely_invalid_outputs
+FAILED tests/test_v1_defects.py::test_v1_decoder_reports_ties - AssertionErro...
+FAILED tests/test_v1_defects.py::test_v1_cache_not_stale_across_seeds - Asser...
+FAILED tests/test_v1_defects.py::test_v1_disclosed_programs_not_used_for_decoding
+FAILED tests/test_v1_defects.py::test_v1_lookup_table_without_implementation_gets_no_adoption_credit
+5 failed in 1.85s

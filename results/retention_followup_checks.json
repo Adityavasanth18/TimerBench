@@ -1,0 +1,214 @@
+{
+ "immediate_no_counter_load_active": [
+  [
+   306,
+   "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 1,
+    "immediate": 7,
+    "none": 8
+   }
+  ],
+  [
+   306,
+   "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 1,
+    "immediate": 7,
+    "none": 8
+   }
+  ],
+  [
+   306,
+   "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 1,
+    "immediate": 7,
+    "none": 8
+   }
+  ],
+  [
+   306,
+   "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 1,
+    "immediate": 7,
+    "none": 8
+   }
+  ],
+  [
+   307,
+   "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 9,
+    "none": 5
+   }
+  ],
+  [
+   307,
+   "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 9,
+    "none": 5
+   }
+  ],
+  [
+   307,
+   "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 9,
+    "none": 5
+   }
+  ],
+  [
+   307,
+   "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 9,
+    "none": 5
+   }
+  ],
+  [
+   308,
+   "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ],
+  [
+   308,
+   "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ],
+  [
+   308,
+   "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ],
+  [
+   308,
+   "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ],
+  [
+   309,
+   "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 7,
+    "none": 7
+   }
+  ],
+  [
+   309,
+   "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 7,
+    "none": 7
+   }
+  ],
+  [
+   309,
+   "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 7,
+    "none": 7
+   }
+  ],
+  [
+   309,
+   "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 7,
+    "none": 7
+   }
+  ],
+  [
+   310,
+   "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ],
+  [
+   310,
+   "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ],
+  [
+   310,
+   "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ],
+  [
+   310,
+   "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "AMBIGUOUS",
+   {
+    "shadow": 2,
+    "immediate": 6,
+    "none": 8
+   }
+  ]
+ ],
+ "compare_event_on_wrap_shadow_inert": {
+  "programs_x_z": 5600,
+  "mismatches": 0
+ },
+ "active_local_defect_outcomes_seeds301_305": {
+  "irq_log_off_by_one / any_factor_abstains / no_false": 80,
+  "latency_extra_cycle / start / abstain": 4,
+  "latency_extra_cycle / start / credited": 36,
+  "rc_also_w1c / irqclr / abstain": 40
+ }
+}

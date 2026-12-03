@@ -1,0 +1,65 @@
+[
+ {
+  "candidate": "opus-4-8-2694e67",
+  "candidate_sha256": "a7be2b0ac63e1ed4c22cc47a73d7695d16d89c458d3ad4b018f73341f3c57093",
+  "replay": 0.7801922931773926,
+  "audio": 0.28623585109627253,
+  "procedural_public_head": 0.4261139326221513,
+  "procedural_renormalised": 0.5326424157776892,
+  "overall_public_head": 0.6105853326501203,
+  "overall_renormalised": 0.6318910292812279,
+  "overall_reported_by_grader": 0.6105853326501203,
+  "published_overall": 0.6318910292812278,
+  "diff_renorm_minus_published": 1.1102230246251565e-16
+ },
+ {
+  "candidate": "opus-4-8-659ac31",
+  "candidate_sha256": "4502932297e07051a20fd408c64b034767dec95af572a2f0f0eb7bea5b154c27",
+  "replay": 0.7259817791744695,
+  "audio": 0.241135682793903,
+  "procedural_public_head": 0.42611369856734127,
+  "procedural_renormalised": 0.5326421232091767,
+  "overall_public_head": 0.5690389437769305,
+  "overall_renormalised": 0.5903446287052977,
+  "overall_reported_by_grader": 0.5690389437769305,
+  "published_overall": 0.5903446287052976,
+  "diff_renorm_minus_published": 1.1102230246251565e-16
+ },
+ {
+  "candidate": "opus-4-8-c0624c3",
+  "candidate_sha256": "f3182da24483093fc6dd0abcb066a39eef97a4ad60d26a0e16be493dea9e4486",
+  "replay": 0.7739918695047002,
+  "audio": 0.6906075769285211,
+  "procedural_public_head": 0.42611347670011324,
+  "procedural_renormalised": 0.5326418458751416,
+  "overall_public_head": 0.687739332428547,
+  "overall_renormalised": 0.7090450062635527,
+  "overall_reported_by_grader": 0.687739332428547,
+  "published_overall": 0.7090450062635527,
+  "diff_renorm_minus_published": 0.0
+ },
+ {
+  "candidate": "att-grok-4-5-7b48769",
+  "candidate_sha256": "2301a4883d832d276cdb1f6394d8a5ca5262bbcee47840e4536748dc9ce058d9",
+  "replay": 0.5902008630269796,
+  "audio": 0.09880815740942747,
+  "procedural_public_head": 0.3872229884210262,
+  "procedural_renormalised": 0.4840287355262828,
+  "overall_public_head": 0.4513267469822785,
+  "overall_renormalised": 0.4706878964033298,
+  "overall_reported_by_grader": 0.4513267469822785,
+  "published_overall": 0.4706878964033298,
+  "diff_renorm_minus_published": 0.0
+ },
+ {
+  "candidate": "grok-4-5-preoracle-ev38",
+  "candidate_sha256": "ff6c62b5bbd27296a9f3a580ac8de2a476db8f57620cac390ddea502cf30fe0f",
+  "replay": 0.5902008630269796,
+  "audio": 0.09880815740942747,
+  "procedural_public_head": 0.38722298842102626,
+  "procedural_renormalised": 0.4840287355262828,
+  "overall_public_head": 0.4513267469822785,
+  "overall_renormalised": 0.4706878964033298,
+  "overall_reported_by_grader": 0.4513267469822785
+ }
+]

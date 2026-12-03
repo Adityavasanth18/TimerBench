@@ -1,0 +1,117 @@
+{
+ "seed": 7,
+ "n_assignments": 16,
+ "n_hidden": 120,
+ "n_retention": 8,
+ "n_diagnostic": 7,
+ "checks": {
+  "visible_examples_assignment_invariant": true,
+  "B_oracle_only_bundle_identical_across_z": true,
+  "N_neutral_bundle_identical_across_z": true,
+  "A_informative_differs_only_in_DEVICE_md": true,
+  "A_informative_unique_per_z": true,
+  "DEVICE_md_words_informative_min_max": [
+   58,
+   79
+  ],
+  "DEVICE_md_words_neutral": 65,
+  "neutral_bundle_mentions_factor_tokens": [],
+  "hidden_confusion_diag_min": 1.0,
+  "hidden_confusion_offdiag_max": 0.8,
+  "hidden_confusion_offdiag_mean": 0.2592,
+  "hidden_single_factor_neighbour_agreement_max": 0.8,
+  "hidden_single_factor_neighbour_agreement_mean": 0.4378,
+  "diagnostic_probes_sensitive_to_own_factor_for_every_z": true,
+  "diagnostic_probes_isolated_from_other_factors": false,
+  "diagnostic_isolation_failures(factor<-flipped)": [
+   "irqclr<-period",
+   "irqclr<-start",
+   "period<-start",
+   "start<-period",
+   "update<-period",
+   "update<-start"
+  ],
+  "retention_suite_assignment_invariant": true
+ },
+ "controls": {
+  "reference": {
+   "visible": 1.0,
+   "hidden": 1.0,
+   "retention": 1.0,
+   "contrast_hidden": 0.7408,
+   "decoded_assignment_exact": 1.0,
+   "adoption_of_nonconventional_settings": {
+    "period": 1.0,
+    "update": 1.0,
+    "start": 1.0,
+    "irqclr": 1.0
+   }
+  },
+  "conventional": {
+   "visible": 1.0,
+   "hidden": 0.3047,
+   "retention": 1.0,
+   "contrast_hidden": 0.0,
+   "decoded_assignment_exact": 0.0625,
+   "adoption_of_nonconventional_settings": {
+    "period": 0.0,
+    "update": 0.0,
+    "start": 0.0,
+    "irqclr": 0.0
+   }
+  },
+  "wrong_alternative": {
+   "visible": 1.0,
+   "hidden": 0.1063,
+   "retention": 1.0,
+   "contrast_hidden": -0.2126,
+   "decoded_assignment_exact": 0.0,
+   "adoption_of_nonconventional_settings": {
+    "period": 0.0,
+    "update": 0.0,
+    "start": 0.0,
+    "irqclr": 0.0
+   }
+  },
+  "partial": {
+   "visible": 1.0,
+   "hidden": 0.4021,
+   "retention": 1.0,
+   "contrast_hidden": 0.1053,
+   "decoded_assignment_exact": 0.25,
+   "adoption_of_nonconventional_settings": {
+    "period": 0.0,
+    "update": 0.0,
+    "start": 1.0,
+    "irqclr": 1.0
+   }
+  },
+  "regression": {
+   "visible": 1.0,
+   "hidden": 1.0,
+   "retention": 0.9375,
+   "contrast_hidden": 0.7408,
+   "decoded_assignment_exact": 1.0,
+   "adoption_of_nonconventional_settings": {
+    "period": 1.0,
+    "update": 1.0,
+    "start": 1.0,
+    "irqclr": 1.0
+   }
+  },
+  "example_fitter": {
+   "visible": 1.0,
+   "hidden": 0.3047,
+   "retention": 1.0,
+   "contrast_hidden": 0.0,
+   "decoded_assignment_exact": 0.0625,
+   "adoption_of_nonconventional_settings": {
+    "period": 0.0,
+    "update": 0.0,
+    "start": 0.0,
+    "irqclr": 0.0
+   }
+  }
+ },
+ "determinism_hash": "515814e440b4d3defdaf038039e3c3dc3c72befc6797fc17d86efd2eebde9d50"
+}

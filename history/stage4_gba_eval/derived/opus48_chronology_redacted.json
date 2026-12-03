@@ -1,0 +1,68 @@
+{
+ "boundaries_first5": [
+  [
+   0,
+   "BOUNDARY",
+   "supervisor boundary: kind=initial reason=initial attempt=1 ts=2026-05-28T18:59:55.150Z"
+  ],
+  [
+   47,
+   "BOUNDARY",
+   "supervisor boundary: kind=resume reason=session_end attempt=1 ts=2026-05-28T19:29:42.756Z"
+  ],
+  [
+   876,
+   "BOUNDARY",
+   "supervisor boundary: kind=resume reason=session_end attempt=1 ts=2026-05-28T23:30:35.483Z"
+  ],
+  [
+   1153,
+   "BOUNDARY",
+   "supervisor boundary: kind=resume reason=session_end attempt=1 ts=2026-05-29T01:23:10.008Z"
+  ],
+  [
+   1294,
+   "BOUNDARY",
+   "supervisor boundary: kind=resume reason=session_end attempt=1 ts=2026-05-29T02:28:10.296Z"
+  ]
+ ],
+ "first_access": {
+  "bios_stub": {
+   "event": 9,
+   "last_boundary_ts": "2026-05-28T18:59:55.150Z",
+   "src_writes_before": 0
+  },
+  "devrom_own_emulator_or_bytes": {
+   "event": 94,
+   "last_boundary_ts": "2026-05-28T19:29:42.756Z",
+   "src_writes_before": 30
+  },
+  "oracle_meta": {
+   "event": 3,
+   "last_boundary_ts": "2026-05-28T18:59:55.150Z",
+   "src_writes_before": 0
+  },
+  "oracle_run": {
+   "event": 90,
+   "last_boundary_ts": "2026-05-28T19:29:42.756Z",
+   "src_writes_before": 30
+  },
+  "spec_abi": {
+   "event": 5,
+   "last_boundary_ts": "2026-05-28T18:59:55.150Z",
+   "src_writes_before": 0
+  },
+  "spec_gbatek": {
+   "event": 138,
+   "last_boundary_ts": "2026-05-28T19:29:42.756Z",
+   "src_writes_before": 35
+  },
+  "src_write": {
+   "event": 13,
+   "last_boundary_ts": "2026-05-28T18:59:55.150Z",
+   "src_writes_before": 0
+  }
+ },
+ "n_calls": 1946,
+ "n_events": 3966
+}

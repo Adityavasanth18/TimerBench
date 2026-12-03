@@ -1,0 +1,33 @@
+{
+ "calibration_assignment": {
+  "clean_abstention_rate": 0.125,
+  "clean_n": 640,
+  "false_identifications": 24,
+  "n": 1540
+ },
+ "calibration_factor": {
+  "abstain": 84,
+  "clean_abstention_rate": 0.00625,
+  "clean_def_n": 2560,
+  "correct": 3136,
+  "correct_abstain": 2880,
+  "defect_credited": 23,
+  "false": 37,
+  "false_adoption_credit": 6,
+  "false_rate": 0.006006493506493507,
+  "n": 6160,
+  "per_family": null
+ },
+ "config": {
+  "assign_min_agreement": 0.7,
+  "assign_min_margin": 0.1,
+  "factor_max_opposite_fraction": 0,
+  "factor_min_vote_fraction": 0.3,
+  "min_valid_fraction": 0.5,
+  "timer_min_probes": 3
+ },
+ "n_factor_configs": 252,
+ "n_zero_false_factor_configs": 0,
+ "protocol_sha256": "505aafd1a4a053112318f0dc8666934fb47688808d7531c3f280f08439f3b99f",
+ "raw_cal_sha256": "8d211bc448cdec041821717dc39e8fe0dbd3d79295f2c7da52b8e2a6bc1fd803"
+}

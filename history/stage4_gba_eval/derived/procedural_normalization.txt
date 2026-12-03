@@ -1,0 +1,5 @@
+procedural published      0.532642
+procedural renormalised   0.532642   (matches published: True)
+procedural public-HEAD    0.426113
+overall recomputed        0.709045   published 0.709045  match=True
+overall under public HEAD 0.687739  (delta -2.13 points)

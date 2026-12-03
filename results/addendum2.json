@@ -1,0 +1,5063 @@
+{
+ "summary": {
+  "n": 560,
+  "strict_false_total": 0,
+  "strict_false_by_family": {
+   "reference_core": 0,
+   "indep_correct": 0,
+   "adopt_regress": 0,
+   "adopt_regress_heldout": 0,
+   "defect_combo": 0,
+   "defect_combo_heldout": 0,
+   "per_timer_single": 0
+  },
+  "clean_strict_all_1": false,
+  "clean_T_all_1": true,
+  "regression_detect_rate": 1.0,
+  "false_regression_flags_clean": 3,
+  "G7prime": false,
+  "G5dprime": false
+ },
+ "rows": [
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.5
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 501,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 501,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.5
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 502,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.25
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 503,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.5
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.5
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.5
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 504,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 504,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "reference_core",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "indep_correct",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "adopt_regress_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 1.0,
+   "regression": false,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.25
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": true,
+   "T": 1.0
+  },
+  {
+   "seed": 505,
+   "family": "defect_combo_heldout",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": null,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.5
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=overflow|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=shadow|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.5
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+2|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=w1c",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  },
+  {
+   "seed": 505,
+   "family": "per_timer_single",
+   "z": "period=compare|update=immediate|start=t+1|irqclr=rc",
+   "strict_false": 0,
+   "adoption_strict": 0.0,
+   "regression": false,
+   "T": 0.75
+  }
+ ]
+}

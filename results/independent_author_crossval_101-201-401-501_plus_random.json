@@ -1,0 +1,15 @@
+{
+ "seeds": [
+  101,
+  201,
+  401,
+  501
+ ],
+ "extra_random_programs": true,
+ "reference_version": "tb-ref-2.0.0",
+ "suite_version": "tb-suites-2.1.0",
+ "programs_x_assignments": 23872,
+ "mismatches": 0,
+ "by_z": {},
+ "audit_cases_failed": 0
+}

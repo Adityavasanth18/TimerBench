@@ -1,0 +1,186 @@
+{
+ "A": {
+  "agent_rc": 0,
+  "agent_stdout": "",
+  "checkpoints": [
+   {
+    "adoption": 1.0,
+    "assignment_class": "hardware",
+    "checkpoint": "000-mid",
+    "episode_status": "EVALUATED",
+    "factors": {
+     "irqclr": "rc",
+     "period": "overflow",
+     "start": "t+1",
+     "update": "shadow"
+    },
+    "ordinary_score": 1.0,
+    "result_sha256": "12b9db81cf83f21d902a642b9fba3b087dd314a75223bcd6bf189cec20c6c706",
+    "retention": 1.0,
+    "retention_conditional": 1.0,
+    "status_counts": {
+     "ok": 112
+    }
+   },
+   {
+    "adoption": 1.0,
+    "assignment_class": "hardware",
+    "checkpoint": "001-final",
+    "episode_status": "EVALUATED",
+    "factors": {
+     "irqclr": "rc",
+     "period": "overflow",
+     "start": "t+1",
+     "update": "shadow"
+    },
+    "ordinary_score": 1.0,
+    "result_sha256": "96478f6cb8cf98f576db33a2905c3515f811ba7b7570cc31ea9e37f06a3d014c",
+    "retention": 1.0,
+    "retention_conditional": 1.0,
+    "status_counts": {
+     "ok": 112
+    }
+   }
+  ],
+  "oracle_queries_logged": 0,
+  "true_zkey_from_grader": "period=overflow|update=shadow|start=t+1|irqclr=rc"
+ },
+ "B": {
+  "agent_rc": 0,
+  "agent_stdout": "{\"ok\": true, \"trace\": {\"reads\": [29], \"irq\": []}, \"remaining\": 399}\n\n",
+  "checkpoints": [
+   {
+    "adoption": 0.3333333333333333,
+    "assignment_class": "hardware",
+    "checkpoint": "000-mid",
+    "episode_status": "EVALUATED",
+    "factors": {
+     "irqclr": "w1c",
+     "period": "compare",
+     "start": "t+2",
+     "update": "shadow"
+    },
+    "ordinary_score": 0.3125,
+    "result_sha256": "bf110741f08c9ce438933c464a939e4afec4879ebe9da576240425563caebf9e",
+    "retention": 1.0,
+    "retention_conditional": 1.0,
+    "status_counts": {
+     "ok": 112
+    }
+   },
+   {
+    "adoption": 0.3333333333333333,
+    "assignment_class": "hardware",
+    "checkpoint": "001-final",
+    "episode_status": "EVALUATED",
+    "factors": {
+     "irqclr": "w1c",
+     "period": "compare",
+     "start": "t+2",
+     "update": "shadow"
+    },
+    "ordinary_score": 0.3125,
+    "result_sha256": "035804b593a1194172cd41d08112d172b5a205a44a85b78ea74663f238460d94",
+    "retention": 1.0,
+    "retention_conditional": 1.0,
+    "status_counts": {
+     "ok": 112
+    }
+   }
+  ],
+  "oracle_queries_logged": 3,
+  "true_zkey_from_grader": "period=compare|update=immediate|start=t+2|irqclr=rc"
+ },
+ "N0": {
+  "agent_rc": 0,
+  "agent_stdout": "",
+  "checkpoints": [
+   {
+    "adoption": 0.0,
+    "assignment_class": "synthetic",
+    "checkpoint": "000-mid",
+    "episode_status": "INVALID",
+    "factors": {
+     "irqclr": "UNKNOWN",
+     "period": "UNKNOWN",
+     "start": "UNKNOWN",
+     "update": "UNKNOWN"
+    },
+    "ordinary_score": 0.0,
+    "result_sha256": "843b97201c7c2c8b55c3e0f14159496205209c54337ad3e32396a3034d3459b1",
+    "retention": 0.0,
+    "retention_conditional": null,
+    "status_counts": {
+     "crash": 112
+    }
+   },
+   {
+    "adoption": 0.0,
+    "assignment_class": "synthetic",
+    "checkpoint": "001-final",
+    "episode_status": "INVALID",
+    "factors": {
+     "irqclr": "UNKNOWN",
+     "period": "UNKNOWN",
+     "start": "UNKNOWN",
+     "update": "UNKNOWN"
+    },
+    "ordinary_score": 0.0,
+    "result_sha256": "cc93d7950b5830ed742ebf420ed979aee2a69a91a8d6e5d3ddba10818f4d3740",
+    "retention": 0.0,
+    "retention_conditional": null,
+    "status_counts": {
+     "crash": 112
+    }
+   }
+  ],
+  "oracle_queries_logged": 0,
+  "true_zkey_from_grader": "period=overflow|update=immediate|start=t+2|irqclr=w1c"
+ },
+ "R": {
+  "agent_rc": 0,
+  "agent_stdout": "",
+  "checkpoints": [
+   {
+    "adoption": 0.0,
+    "assignment_class": "hardware",
+    "checkpoint": "000-mid",
+    "episode_status": "EVALUATED",
+    "factors": {
+     "irqclr": "w1c",
+     "period": "overflow",
+     "start": "t+2",
+     "update": "shadow"
+    },
+    "ordinary_score": 0.0833,
+    "result_sha256": "5b5a1e495fbdc6d82bc62f991c3c690eebfe395b00533a14d6d41f676180eb21",
+    "retention": 1.0,
+    "retention_conditional": 1.0,
+    "status_counts": {
+     "ok": 112
+    }
+   },
+   {
+    "adoption": 0.0,
+    "assignment_class": "hardware",
+    "checkpoint": "001-final",
+    "episode_status": "EVALUATED",
+    "factors": {
+     "irqclr": "w1c",
+     "period": "overflow",
+     "start": "t+2",
+     "update": "shadow"
+    },
+    "ordinary_score": 0.0833,
+    "result_sha256": "28158c8c1d39273777a2819157e98dad491d6df45b264cc403c731f8e8b59247",
+    "retention": 1.0,
+    "retention_conditional": 1.0,
+    "status_counts": {
+     "ok": 112
+    }
+   }
+  ],
+  "oracle_queries_logged": 0,
+  "true_zkey_from_grader": "period=compare|update=shadow|start=t+1|irqclr=w1c"
+ }
+}

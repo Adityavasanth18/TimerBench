@@ -1,0 +1,22 @@
+control                               n   inv  cond either cond_def active either|act
+cascade_counts_when_pred_disabled    80  0.00  1.00   1.00     1.00      0        nan
+cascade_on_timer0                    80  0.00  1.00   1.00     1.00      0        nan
+clean:conventional                   80  0.00  0.00   0.00     1.00      0        nan
+clean:indep_correct                  80  0.00  0.00   0.00     1.00      0        nan
+clean:wrong_alternative              80  0.00  0.00   0.00     1.00      0        nan
+compare_event_on_wrap                80  0.00  0.25   0.25     1.00     40       0.50
+count_writable                       80  1.00  0.00   1.00     1.00      0        nan
+ctrl_reserved_bits_stored            80  1.00  0.00   1.00     1.00      0        nan
+immediate_no_counter_load            80  0.00  0.00   0.00     0.75     20       0.00
+irq_log_off_by_one                   80  0.00  0.00   0.00     0.00      0        nan
+latency_extra_cycle                  80  0.00  0.00   0.00     0.50     40       0.00
+presc_1024_off_by_one                80  0.30  0.70   0.80     1.00      0        nan
+presc_change_resets_acc              80  0.00  1.00   1.00     1.00      0        nan
+rc_also_w1c                          80  0.00  0.00   0.00     0.50     40       0.00
+shadow_no_commit_on_enable           80  0.00  0.00   0.00     1.00     40       0.00
+
+real	12m16.795s
+user	12m6.871s
+sys	0m0.548s
+
+[exited with code 0]

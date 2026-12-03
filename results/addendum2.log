@@ -1,0 +1,19 @@
+{
+ "n": 560,
+ "strict_false_total": 0,
+ "strict_false_by_family": {
+  "reference_core": 0,
+  "indep_correct": 0,
+  "adopt_regress": 0,
+  "adopt_regress_heldout": 0,
+  "defect_combo": 0,
+  "defect_combo_heldout": 0,
+  "per_timer_single": 0
+ },
+ "clean_strict_all_1": false,
+ "clean_T_all_1": true,
+ "regression_detect_rate": 1.0,
+ "false_regression_flags_clean": 3,
+ "G7prime": false,
+ "G5dprime": false
+}
