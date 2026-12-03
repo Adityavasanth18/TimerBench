@@ -73,8 +73,8 @@ limited evidence about those sampled completions, not evidence that no framing e
 No assignment as a whole corresponds to a documented device. Settings are labelled vendor, community,
 inspired or synthetic (`docs/PROVENANCE.md`). Both start-latency settings and clear-on-read are
 "inspired": my interpretations or composites of documented behaviour. Immediate reload in overflow
-mode is synthetic: I could not find it on any device. So 12 assignments contain inspired settings and
-4 contain a synthetic one. The GBA's own timer start latency is not documented, and emulators
+mode is synthetic: I could not find it on any device. All 16 assignments contain inspired settings;
+4 also contain a setting classified as synthetic, leaving 12 with weakest provenance 'inspired'. The GBA's own timer start latency is not documented, and emulators
 disagree. Two vendor citations (ARM SysTick, ATmega328P CTC) could not be re-read directly. Section
 numbers in ST manuals change between revisions and need checking against the cited revision.
 
@@ -82,8 +82,10 @@ numbers in ST manuals change between revisions and need checking against the cit
 
 * The planned sign-flip test is exact only for the sharp null (no episode responds to its assignment),
   and is valid only because pair orientation is randomised. Under a weak null with skewed effects it
-  rejected 17.1% of the time. Average-effect claims need a t lower bound as well.
-* Power for that combined rule has not been computed. It must be before Phase 1.
+  rejected 17.1% of the time. A further counterexample shows that the proposed combination of the
+  sharp-null test and t lower bound can also exceed the nominal false-positive rate under a weak null.
+  The rule is on hold; see `docs/decisions/PUBLICATION_AUDIT.md`.
+* A revised average-effect method needs justified error control and power analysis before Phase 1.
 * The power analysis is sensitive to abstention and build-failure rates on real agent code, which are
   unknown.
 

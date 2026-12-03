@@ -14,8 +14,7 @@ being named as a familiar one, and on whether the information is stated, shown a
 has to be discovered through an oracle.
 
 The question came out of regrading public GBA Eval checkpoints. Grok 4.5's code, rebuilt from its
-transcript as it stood just before its first call to the reference emulator, scored 47.1 of its final
-65.4. By then it had read two short specification extracts. That is one trajectory, and it is equally
+transcript as it stood just before its first call to the reference emulator, scored 47.1 in the native regrade, compared with the published final score of 65.4. By then it had read two short specification extracts. That is one trajectory, and it is equally
 consistent with general competence. I take it as the reason to ask the question, not as evidence of
 memorisation.
 
@@ -26,15 +25,15 @@ calls even with updated documentation in context
 ([arXiv 2604.09515](https://arxiv.org/abs/2604.09515)). Changing a familiar convention exposes reliance
 on memorised conventions (Wu et al., *Reasoning or Reciting?*, NAACL 2024). Among replication benchmarks,
 ProgramBench ([arXiv 2605.03546](https://arxiv.org/abs/2605.03546), §4.1) requires a different
-implementation language to block regurgitated code. Its scores did not fall uniformly across models.
+implementation language to reduce direct reproduction of memorised source code. Its scores did not fall uniformly across models.
 MirrorCode screens its targets for textual memorisation of source code, which is a different thing from
 familiarity with behaviour. ChiProgramBench varies the information given, but leaves recall of public
 designs as a confound. CTE-Bench
 ([arXiv 2609.36647](https://arxiv.org/abs/2609.36647)) asks models to predict how a changed stateful
-service responds. In what I checked, which was targeted searches and not a systematic review, I found no
-study that randomises the target's behaviour in an implementation task and reads the implemented
-behaviour back out of the code. A language switch removes copied code, but not knowledge of how the
-target behaves.
+service responds. The proposed distinction here is to randomise target behaviour in an implementation task and decode
+which setting the resulting artifact implements. The related-work search was targeted, not systematic;
+I do not claim priority or established novelty. A language switch can constrain direct code copying,
+but it does not remove knowledge of how the target behaves.
 
 ## Proposed measurement
 
@@ -69,22 +68,24 @@ written over long tasks.
 All results so far concern the instrument, not agents.
 
 * **Decoder precision.** Thresholds were frozen after calibration. Two evaluations on fresh seeds then
-  produced no false attributions in 33,760 factor decisions, across 28 families of adversarial
+  produced no false attributions under the existing control labels in 33,760 factor decisions, across 28 families of adversarial
   synthetic implementations: lookup tables of the disclosed evidence, random and malformed output,
-  crashes, and partial, contradictory and per-instance-inconsistent code.
+  crashes, and partial, contradictory and per-instance-inconsistent code. These decisions share
+  implementations and seeds; they are not independent reliability trials.
 * **Agreement with the specification.** An implementation written in a separate session from the
   specification alone agrees with the reference on 23,872 runs.
 * **What the authorship means.** The reference, the controls and that second implementation were all
   written by an AI model (Claude), the latter by the same model family. So the agreement checks are not
   independent authorship, and no code from a model under test has been decoded.
-* **Known weakness.** Implementations that choose the right setting but contain a bug in it are still
-  credited.
+* **Known weakness.** Implementations that choose the right setting but contain a bug in it can still
+  receive credit (243 factor decisions across the two held-out evaluations).
 * **Hardware grounding.** Every assignment includes at least one hardware-inspired setting, and four
   include one I could not find on any real device. No assignment corresponds to a documented device.
-* **Statistics.** The planned sign-flip test identifies only the sharp null that no episode responds to
-  its assignment, so average-effect claims need a separate bound.
-* **Open gates.** Two gates from a targeted re-test remain formally failed, and power for the combined
-  decision rule has not been computed.
+* **Statistics.** The sign-flip test addresses the sharp null that no episode responds to its assignment.
+  The proposed additional t lower bound is not sufficient for general weak-null inference with eight
+  pairs; a zero-mean counterexample is documented in the [audit addendum](docs/decisions/PUBLICATION_AUDIT.md).
+* **Open gates.** Two gates from a targeted re-test remain formally failed. The confirmatory average-effect
+  rule must be revised and its error control and power established before Phase 1.
 
 The most serious risk is that the measurement does not discriminate. Agents may implement explicitly
 stated deviations nearly always, leaving agreement near its maximum in every condition. I do not know

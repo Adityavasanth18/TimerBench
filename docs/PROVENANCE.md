@@ -12,31 +12,31 @@
 
 # Provenance of the randomised behaviours (tb-spec-2.0.0)
 
-**Scope of the claim.** Each *individual setting* below has real-device documentation unless it is
-marked otherwise. No *combination* of settings is claimed to be a real device. Every one of the 16
+**Scope of the claim.** The settings below range from documented mechanisms to inspired and synthetic
+conventions. No *combination* of settings is claimed to be a real device. Every one of the 16
 assignments is a synthetic composite. Sources come from the Stage V-A documentation search, recorded
 in the conversation research report "TimerBench: Real-Hardware Documentation for Each Factor
 Setting". Section numbers in ST manuals change between revisions; check them against the cited
 revision before publication.
 
 Labels used in code (`timerbench/core.py: SETTING_PROVENANCE, setting_provenance(), assignment_class()`):
-* **documented:** a vendor manual, or an authoritative community hardware reference (GBATEK,
-  Pan Docs), describes this behaviour on a real device.
+* **vendor:** a vendor manual describes the underlying mechanism; exact citation verification is noted below.
+* **community:** an authoritative community hardware reference (GBATEK, Pan Docs) describes it.
 * **inspired:** modelled on documented behaviour of a related mechanism, not that exact behaviour.
 * **synthetic:** no documented device found.
 
 | Factor | Setting | Label | Real-device support (primary first) |
 |---|---|---|---|
-| D1 period | overflow (count to 0xFFFF, reload from RELOAD; COUNT := RELOAD on enable) | documented | GBA timers TM0–TM3 (GBATEK "GBA Timers", community reference); Game Boy DMG TIMA/TMA (Pan Docs) |
-| D1 period | compare (count 0..RELOAD, reset to 0; a top below the count is reached only after wrapping at 0xFFFF) | documented | ST RM0008 Rev 21, general-purpose timers, upcounting mode; ATmega328P datasheet 7810D, Timer/Counter1 CTC mode, including the warning that a lowered TOP forces a run to 0xFFFF and wrap |
-| D2 update | shadow (buffered, committed at the next update event) | documented | ST RM0008, TIMx_CR1.ARPE = 1 (auto-reload preload); GBA reload register is used only at overflow or enable (GBATEK); Intel 8254 mode 2 (231164-005) |
-| D2 update | immediate, with D1 = compare | documented | ST RM0008, ARPE = 0; ATmega328P CTC mode (OCR1A not double-buffered) |
+| D1 period | overflow (count to 0xFFFF, reload from RELOAD; COUNT := RELOAD on enable) | community | GBA timers TM0–TM3 (GBATEK "GBA Timers", community reference); Game Boy DMG TIMA/TMA (Pan Docs) |
+| D1 period | compare (count 0..RELOAD, reset to 0; a top below the count is reached only after wrapping at 0xFFFF) | vendor | ST RM0008 Rev 21, general-purpose timers, upcounting mode; ATmega328P datasheet 7810D, Timer/Counter1 CTC mode, including the warning that a lowered TOP forces a run to 0xFFFF and wrap |
+| D2 update | shadow (buffered, committed at the next update event) | vendor | ST RM0008, TIMx_CR1.ARPE = 1 (auto-reload preload); GBA reload register is used only at overflow or enable (GBATEK); Intel 8254 mode 2 (231164-005) |
+| D2 update | immediate, with D1 = compare | vendor | ST RM0008, ARPE = 0; ATmega328P CTC mode (OCR1A not double-buffered) |
 | D2 update | immediate, with D1 = overflow (the write also loads COUNT) | **synthetic** | No overflow-reload up-counter found that does this; GBATEK documents the opposite for the GBA. Closest analogues: Intel 8254 mode 0 (a new count loads on the next CLK, down-counter) and ARM SysTick SYST_CVR (write clears the counter, separate register). Treated as 8254-mode-0-inspired, synthetic |
-| D3 start | t+2 (enabling write at t, cycle t+1 unclocked, first count visible at t+2) | documented | ST STM32 time-base unit (counter enable takes effect one clock after CEN; vendor note); Intel 8254 (the load CLK does not decrement). **The GBA's own timer start latency is NOT documented.** Emulator sources disagree (one cycle in NanoBoyAdvance's changelog, two master cycles in a second-hand report on SkyEmu), so no GBA claim is made |
+| D3 start | t+2 (enabling write at t, cycle t+1 unclocked, first count visible at t+2) | inspired | ST STM32 time-base unit (counter enable takes effect one clock after CEN; vendor note); Intel 8254 (the load CLK does not decrement). **The GBA's own timer start latency is NOT documented.** Emulator sources disagree (one cycle in NanoBoyAdvance's changelog, two master cycles in a second-hand report on SkyEmu), so no GBA claim is made |
 | D3 start | t+1 (first count at t+1) | inspired | Idealised immediate start; no specific device cited |
-| D4 IF clear | w1c (write 1 to clear; reads do not clear) | documented | ATmega328P TIFR1 (write logic one to clear); GBA IF register (GBATEK) |
-| D4 IF clear | rc (read returns and clears all bits; writes ignored) | documented | ARM DUI 0497A SysTick SYST_CSR.COUNTFLAG (cleared by reading); Microchip SAM TC_SR (status cleared on read); PC16550D IIR/LSR. "Writes ignored" is this benchmark's convention |
-| common | cascade / count-up (timer i counts timer i-1's period events, prescaler ignored; not on timer 0) | documented | GBATEK TMxCNT_H bit 2 "count-up timing" |
+| D4 IF clear | w1c (write 1 to clear; reads do not clear) | vendor | ATmega328P TIFR1 (write logic one to clear); GBA IF register (GBATEK) |
+| D4 IF clear | rc (read returns and clears all bits; writes ignored) | inspired | ARM DUI 0497A SysTick SYST_CSR.COUNTFLAG (cleared by reading); Microchip SAM TC_SR (status cleared on read); PC16550D IIR/LSR. "Writes ignored" is this benchmark's convention |
+| common | cascade / count-up (timer i counts timer i-1's period events, prescaler ignored; not on timer 0) | community | GBATEK TMxCNT_H bit 2 "count-up timing" |
 
 **The t+2 startup convention** is fixed in `docs/SPEC.md` D3 and tested by
 `tests/test_spec_audit.py` (`start_presc1`, `start_presc64`, `presc1024_boundary`,
@@ -44,8 +44,9 @@ Labels used in code (`timerbench/core.py: SETTING_PROVENANCE, setting_provenance
 about GBA hardware. Per the Stage V-A direction, no further research effort was spent on GBA timing.
 
 **Assignment classes.** Assignments with period = overflow and update = immediate (4 of 16) are
-`synthetic`; the other 12 are `hardware` (every setting documented). Every analysis reports results
-separately by this class (`decoder.score()['adoption_by_provenance']`, and `by_assignment_class` in
+`synthetic`; the other 12 have weakest provenance `inspired` and retain the legacy code label
+`hardware` for compatibility. That label does not mean every setting is documented. Historical
+analyses report results separately by this legacy class (`decoder.score()['adoption_by_provenance']`, and `by_assignment_class` in
 `results/evaluation.json`).
 
 **Source URLs** (opened by the documentation search, not re-verified in this stage):
