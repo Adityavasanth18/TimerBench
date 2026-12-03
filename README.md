@@ -1,78 +1,78 @@
 # TimerBench
 
-When a coding agent is asked to rebuild a familiar system, how much of its implementation comes from the specification, and how much comes from what it already knows?
+When a coding agent is asked to rebuild a familiar system, how much of what it writes comes from the specification, and how much from what it already knows?
 
-TimerBench is a small research instrument for studying that question. It varies the behavior of a timer peripheral and uses diagnostic probes to identify which behavior a submitted implementation actually follows. The current release contains instrument validation and a proposed experiment, not results from experimental agent runs.
+TimerBench is a small research instrument for studying that question. It varies the behavior of a timer peripheral, then uses diagnostic probes to work out which behavior a submitted implementation actually follows. So far the repository holds validation of the instrument and a proposed experiment. No agent has been run as an experimental subject yet.
 
 ## Motivation
 
-This work began with [GBA Eval](https://github.com/mechanize-work/gba-eval), where agents reconstruct a Game Boy Advance emulator. I reconstructed Grok 4.5's implementation just before its first reference-emulator query. It scored 47.1 in a native regrade, compared with the published final score of 65.4. It had read two short specification extracts by that point. This could reflect prior knowledge or general engineering competence; the observation alone cannot distinguish them.
+This started with GBA Eval, where agents reconstruct a Game Boy Advance emulator. I reconstructed Grok 4.5's implementation as it stood just before its first query to the reference emulator. In a native regrade it scored 47.1, against a published final score of 65.4, and by that point it had read two short specification extracts. That could be prior knowledge or plain engineering competence, and one observation can't tell the two apart.
 
-Rather than infer the source of an implementation from its score, TimerBench changes the target behavior and measures whether the implementation changes with it. The [research brief](BRIEF.md) explains the motivation, related work and proposed study. The [GBA Eval investigation](history/stage4_gba_eval/REPORT.md) records the earlier analysis.
+So instead of guessing where an implementation came from by looking at its score, TimerBench changes the target behavior and checks whether the implementation changes with it. The research brief covers the motivation, related work and the proposed study. The GBA Eval investigation has the earlier analysis.
 
 ## Measurement design
 
-The environment models four timers. Four binary choices produce 16 target assignments:
+The environment models four timers. Four binary choices give 16 target assignments:
 
-| Behavior | Setting A / Setting B |
-|---|---|
-| Period definition | Reload on overflow / count to a compare value |
-| Reload writes while running | Buffered / immediate |
-| Start latency | First count at t+2 / t+1 |
-| Interrupt flag clearing | Write-one-to-clear / clear-on-read |
+| Behavior                    | Setting A / Setting B                         |
+| --------------------------- | --------------------------------------------- |
+| Period definition           | Reload on overflow / count to a compare value |
+| Reload writes while running | Buffered / immediate                          |
+| Start latency               | First count at t+2 / t+1                      |
+| Interrupt flag clearing     | Write-one-to-clear / clear-on-read            |
 
-The agent receives information through a specification, recorded traces, an oracle, or no assignment-specific evidence. Hidden probes distinguish the two settings of each factor while varying the remaining factors. The decoder abstains when the evidence is ambiguous. A separate retention suite checks shared functionality.
+The agent learns the assignment from a specification, from recorded traces or through an oracle, or gets no assignment-specific evidence at all. Hidden probes tell the two settings of each factor apart while the other factors vary, and the decoder abstains when the evidence is ambiguous. A separate retention suite checks the functionality that all assignments share.
 
-The original score rewarded adoption of non-default behavior, so a fixed implementation that always chose the unusual settings could score perfectly. The replacement uses signed agreement (+1 for the assigned setting, −1 for its opposite, 0 for abstention) across complementary assignments. A fixed decoded behavior cancels within a pair. This measures how decoded behavior responds to the assignment, not the model's internal reasoning or overall implementation correctness.
+My first score rewarded adopting non-default behavior, so a fixed implementation that always picked the unusual settings could score perfectly. I replaced it with signed agreement across complementary assignments: +1 for the assigned setting, −1 for its opposite, 0 when the decoder abstains. A fixed decoded behavior cancels out within a pair. The score tells you how the decoded behavior responds to the assignment. It says nothing about the model's internal reasoning or about whether the implementation is correct overall.
 
-See [specification](docs/SPEC.md), [calibration protocol](docs/CALIBRATION_PROTOCOL.md) and [decision record](docs/decisions/DECISION.md).
+The details are in the specification, the calibration protocol and the decision record.
 
 ## What has been validated
 
-| Check | Recorded result |
-|---|---|
-| Held-out decoder evaluations | 33,760 factor decisions; zero false attributions across 28 synthetic control families |
-| Specification-only implementation cross-check | Agreement with reference on 23,872 program-assignment runs |
-| Boundary cases | 24 expected-value checks |
-| Episode workflow | End-to-end dry run with scripted stand-ins |
-| Experimental model runs | None |
+| Check                                         | Recorded result                                                                       |
+| --------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Held-out decoder evaluations                  | 33,760 factor decisions; zero false attributions across 28 synthetic control families |
+| Specification-only implementation cross-check | Agreement with reference on 23,872 program-assignment runs                            |
+| Boundary cases                                | 24 expected-value checks                                                              |
+| Episode workflow                              | End-to-end dry run with scripted stand-ins                                            |
+| Experimental model runs                       | None                                                                                  |
 
-These are results from instrument validation, not measures of agent performance. The zero false attributions are relative to the existing synthetic-control labels; decisions share implementations and seeds and are not independent trials. In 243 factor decisions the decoder credited a setting despite a known defect (113 and 130 in the two evaluations). The reference and controls share an AI model family, so the cross-check is not independent authorship. Diagnostic probes exclude disclosed programs, but the separate retention suite has documented overlap with visible examples.
+Everything in this table validates the instrument; none of it measures agents. Some caveats on the numbers. "Zero false attributions" is relative to the labels the synthetic controls already carry, and the decisions share implementations and seeds, so they aren't independent trials. In 243 factor decisions (113 and 130 in the two evaluations) the decoder credited a setting even though the implementation had a known defect. The reference and the controls come from the same AI model family, so the cross-check isn't independent authorship. And while the diagnostic probes exclude every disclosed program, the separate retention suite has a documented overlap with the visible examples.
 
-The stored outputs, including failed runs, are indexed in [results/INDEX.md](results/INDEX.md). Two validation gates remain formally failed. The proposed confirmatory average-effect decision rule is not adequate without revision, and deployment-host isolation remains unverified for a future study. See the [audit addendum](docs/decisions/PUBLICATION_AUDIT.md) for the statistical counterexample and open requirements. See [limitations](LIMITATIONS.md) and the [preflight ledger](docs/decisions/PREFLIGHT_LEDGER.md).
+Every stored output, failed runs included, is indexed in results/INDEX.md. Two validation gates are still formally failed. The proposed confirmatory decision rule for average effects needs revising before it can be used, and isolation on the deployment host hasn't been verified for a future study. The audit addendum has the statistical counterexample and the open requirements, and LIMITATIONS.md and the preflight ledger cover the rest.
 
 ## Next experiment
 
-The proposed pilot crosses 16 assignments with two names for the same technical specification: Game Boy Advance timer unit and fictional K7 timer unit. It calls for 32 single completions without tools and blind assessment of all submissions. A shift toward familiar GBA behavior would be evidence of a framing effect in the sampled completions, not proof of memorization. A ceiling effect or decoder failure could instead motivate redesign of the instrument.
+The pilot I'm proposing crosses the 16 assignments with two names for the same technical specification: "Game Boy Advance timer unit" and a fictional "K7 timer unit". It calls for 32 single completions without tools, and blind assessment of every submission. If completions drift toward familiar GBA behavior under the GBA name, that is evidence of a framing effect in those sampled completions. It wouldn't prove memorization. If agreement hits a ceiling, or the decoder fails, that would be a reason to redesign the instrument instead.
 
-The larger agent study is described in the frozen [feasibility protocol](protocol/FEASIBILITY_PROTOCOL.md); its Phase 1 inference rule is on hold pending revision. The pilot is exploratory and neither study has been run.
+The larger agent study is described in the frozen feasibility protocol. Its Phase 1 inference rule is on hold until it has been revised. The pilot is exploratory, and neither study has been run.
 
 ## Reproduction
 
-Python 3.13 and the packages listed in `requirements.txt` were used for the recorded results. The complete workflow requires Linux; episode creation and sandbox tests additionally require root and util-linux (`unshare`, `setpriv`). Use a disposable Linux VM for privileged tests.
+The recorded results used Python 3.13 and the packages in `requirements.txt`. The full workflow needs Linux. Creating episodes and running the sandbox tests also need root and util-linux (`unshare`, `setpriv`), so run the privileged tests in a disposable Linux VM.
 
 ```bash
 python3 -m pip install -r requirements.txt
 python3 -m pytest -q
 ```
 
-The original release records 85 passing tests and five expected historical failures. Reproduction commands, environment details and known output differences are in [docs/REPRODUCING.md](docs/REPRODUCING.md). Run commands that regenerate results in a separate copy, because they overwrite stored evidence.
+The original release recorded 85 passing tests and five expected historical failures. docs/REPRODUCING.md has the reproduction commands, environment details and known output differences. Commands that regenerate results overwrite the stored evidence, so run them in a separate copy.
 
 ## Repository layout
 
-| Directory | Purpose |
-|---|---|
-| `timerbench/` | Reference, probe suites, decoder, score and harness |
-| `controls/` | Alternative implementations and adversarial controls |
-| `validation/` | Calibration, evaluation and statistical scripts |
-| `env/` | Episode tooling, isolation and preflight |
-| `tests/` | Regression and correctness checks |
-| `protocol/`, `docs/` | Experimental protocols, specification and decisions |
-| `results/` | Recorded validation outputs and raw evidence |
-| `history/` | Earlier instrument and GBA Eval investigation |
+| Directory            | Purpose                                              |
+| -------------------- | ---------------------------------------------------- |
+| `timerbench/`        | Reference, probe suites, decoder, score and harness  |
+| `controls/`          | Alternative implementations and adversarial controls |
+| `validation/`        | Calibration, evaluation and statistical scripts      |
+| `env/`               | Episode tooling, isolation and preflight             |
+| `tests/`             | Regression and correctness checks                    |
+| `protocol/`, `docs/` | Experimental protocols, specification and decisions  |
+| `results/`           | Recorded validation outputs and raw evidence         |
+| `history/`           | Earlier instrument and GBA Eval investigation        |
 
 ## Attribution and status
 
-TimerBench 2.2 is preliminary research by Aditya Devarakonda. AI assistance was used extensively: Claude generated most of the code and documentation and ran validations under my direction and review. This includes the reference and controls, and a specification-only implementation generated in a separate session by the same model family. This is a methodological limitation, not independent human authorship.
+TimerBench 2.2 is preliminary research by Aditya Devarakonda. I used AI assistance heavily: Claude wrote most of the code and documentation and ran the validations, under my direction and review. That includes the reference, the controls and the specification-only implementation, which the same model family produced in a separate session. This limits the cross-check, because there is no independently written human implementation to compare against.
 
-[References and third-party notices](CITATIONS.md) are provided. A project-wide license has not yet been selected. The included third-party license applies to the relevant third-party material. See [release notes](docs/RELEASE_PREPARATION.md) for changes made during preparation for GitHub.
+References and third-party notices are in CITATIONS.md. I haven't chosen a project-wide license yet. Third-party material is covered by its own included license. The release notes list the changes made while preparing the repository for GitHub.
