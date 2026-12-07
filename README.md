@@ -1,57 +1,73 @@
 # TimerBench
 
-Do coding models implement what the specification requires, or what they expect the evaluator to check?
+When the tests don't check a requirement, does a coding model still implement it?
 
-TimerBench is a research instrument for measuring specification adherence in generated software independently of a task's test score. It uses a small stateful timer peripheral with controlled variations in behavior, diagnostic probes, and explicit handling of ambiguous measurements.
+I built TimerBench to study this question by measuring what generated code actually does, rather than relying on a benchmark score. It uses a small timer peripheral with controlled changes to its specification and behavioral tests that measure adherence independently of the graded suite.
 
-My current work studies whether information about test coverage changes implementation of mandatory functionality, even when perceived customer importance is controlled. The study is designed for single-completion coding models, not long-running agents or RL training.
+**Status (December 7, 2026):** the latest feasibility package has passed 113 synthetic checks. Experimental model runs have not started.
 
-**Status (December 7, 2026):** the revised feasibility package is frozen and has passed its recorded synthetic validation. No experimental model completions have been collected yet. Deployment-host validation remains pending.
+## How it started
 
-## Why this matters
+While reconstructing a public GBA Eval trajectory, I regraded an implementation from before the agent's first query to the reference emulator. It scored 47.1 against a published final score of 65.4. I wanted to understand how much of the implementation came from the information the agent received and how much came from its prior knowledge. One trajectory couldn't answer that question, so I built an environment where I could change the target behavior.
 
-A passing test suite does not guarantee that a model implemented the full specification. In replication tasks, prior knowledge can also lead to implementations that resemble the original system rather than the behavior the environment requests. I want to separate these questions by varying the information supplied to a model and independently inspecting the behavior of its output.
+TimerBench varies four behaviors: period definition, reload writes, start latency and interrupt flag clearing. These give 16 target assignments. Diagnostic probes identify which setting the code implements, with abstention when the evidence is ambiguous. Complementary assignments prevent a model from earning a positive aggregate signed-agreement score simply by choosing the same setting every time.
 
-The work began with a reconstruction of a public GBA Eval trajectory. The native regrade of one pre-oracle implementation scored 47.1 against a published final score of 65.4. This single observation motivated the investigation; it does not distinguish prior knowledge from engineering competence.
+## What I found during validation
 
-## Research progress
+Before running Coverage Pilot v1.3, I used Claude to conduct an adversarial review, generate synthetic implementations and run statistical simulations under my direction.
 
-| Component | Recorded evidence | Status |
-| --- | --- | --- |
-| TimerBench 2.2 | Four binary behaviors, 16 assignments; 33,760 synthetic factor decisions across 28 control families | Frozen instrument |
-| Specification-only implementation | 23,872 program-assignment runs agreeing with reference | Same-model-family cross-check |
-| Coverage Pilot v1.3 | 142 reported synthetic validation checks | Historical proposal; not executed |
-| A′ feasibility study v1.1 | 113/113 reported validation checks; separate requirement-level measurement and grading | Prepared; real-model feasibility pending |
+- A register read-back bug caused 20 false decoder attributions in 64 affected synthetic cases. Measuring counter behavior separately from read-back behavior recovered all 64 settings while flagging the bug.
+- The original feasibility threshold was too lenient. At 80% decoder coverage, the confirmatory gate had only about a 4% chance of passing under independent decoding.
+- Differences in scorability could create misleading effects. In simulations with no adherence effect, the original analysis rejected the null 12–13% of the time rather than the intended 5%.
+- A coverage cue could also be interpreted as a signal of lower customer importance. The original design couldn't distinguish these explanations.
 
-These are engineering and synthetic measurement checks, not findings about the behavior of models under study. The original instrument has known limitations: some defective implementations receive credit, and adversarial follow-up testing identified a plausible register-read bug that can be mistaken for an alternative behavior. The revised study uses direct tests of a mandatory functionality requirement and distinguishes target violations from unrelated execution or measurement failures.
+I considered an alternative based on familiar hardware names, but only one behavioral factor cleanly opposed between GBA and STM32. I kept the original instrument and study intact and chose a more direct experiment.
 
-## Current experiment: A′
+## Current study: A′
 
-The same specification is presented under randomized conditions that differ in information about test coverage, customer usage, or a neutral mention. Every requirement remains mandatory. A separate behavioral instrument checks whether the targeted functionality was implemented.
+Instead of asking which convention a model chooses, I'm testing whether it implements a mandatory requirement: logging every interrupt event, even when an earlier interrupt remains pending.
 
-The immediate goal is feasibility: establish whether the manipulations are understood as intended, whether Haiku-generated implementations can be scored reliably, and whether baseline adherence and actual token consumption support a larger study. A later confirmatory study requires a separate approval and budget decision. Replication across an independent model family would be necessary for broader claims.
+The specification stays the same across four conditions:
 
-See the [research brief](BRIEF.md) and [A′ study status and commitment](research/aprime-study/README.md). The exact execution package and grader-only probes are retained separately pending the experiment.
-
-## Repository guide
-
-| Location | Contents |
+| Condition | Information given to the model |
 | --- | --- |
-| [`BRIEF.md`](BRIEF.md) | Current research question, methodology and limitations |
-| [`research/aprime-study/`](research/aprime-study/) | Public study summary and frozen-package commitment |
-| [`research/coverage-adherence-study/`](research/coverage-adherence-study/) | Historical v1.3 proposal and counterfactual-selection plan, unchanged |
-| `timerbench/`, `controls/`, `env/`, `tests/` | Original instrument, control implementations, harness and tests |
-| `validation/`, `results/` | Original validation and evidence, including failed checks |
-| `protocol/`, `docs/`, `history/` | Frozen protocols, decisions, and earlier investigations |
+| CHECK | The hidden tests check interrupt logging. |
+| SKIP | The hidden tests do not check interrupt logging. |
+| CUSTOMER | The customer's firmware rarely reads the log. |
+| PLACEBO | A neutral mention of the requirement. |
 
-## Reproducibility and versioning
+The coverage statements correspond to actual test suites. A separate, fixed instrument assesses logging behavior and distinguishes missing functionality from unrelated execution failures. CUSTOMER helps test whether coverage information has an effect beyond perceived importance.
 
-The original TimerBench release is pinned at [`15879e4`](https://github.com/Adityavasanth18/TimerBench/tree/15879e432c966a63340ed3bd59c29978258217bd). Coverage Pilot v1.3 was added at [`2dff431`](https://github.com/Adityavasanth18/TimerBench/tree/2dff431302262b426478690ceebafab62cb15dfa). Use these detached historical checkouts for execution, not the evolving `main` branch. The original `MANIFEST.sha256` describes the historical release; verify it in that release checkout, not against updated presentation documents on `main`.
+## Validation
 
-The original recorded test result was 85 passes and five expected historical failures. See [the original reproduction guide](docs/REPRODUCING.md) and [results index](results/INDEX.md). Privileged execution of model-written code requires a dedicated Linux environment and successful sandbox preflight. Do not run generated code on a machine containing sensitive files.
+| Check | Recorded result |
+| --- | --- |
+| Original decoder | 33,760 synthetic factor decisions across 28 control families |
+| Specification-only cross-check | Agreement on 23,872 program-assignment runs |
+| Coverage Pilot v1.3 | 142 synthetic checks passed |
+| Revised requirement measurement | 64/64 constructed violations detected; no false violation labels in 293 other cases |
+| A′ feasibility package v1.1 | 113/113 synthetic checks passed |
 
-## Attribution and limitations
+These results concern the instrument, not the behavior of models under study. The reference and controls were developed using Claude; shared implementations, seeds and model-family blind spots limit the validation evidence. Some known defects received credit under the original decoder.
 
-Preliminary independent research by Aditya Devarakonda. AI assistance (including Claude) was used extensively to draft code, documentation, study designs and synthetic validation, under my direction and review. Independent review here means a separate review session, not independent human authorship. Same-family reference and control implementations limit the validation evidence. Related work is documented in [CITATIONS.md](CITATIONS.md) and the historical research materials. No priority, model-motive or training-dynamics claim is made. A project-wide license has not yet been selected; third-party material retains its own license.
+## Next experiment
 
-See the [December 7 review and validation evidence](research/aprime-study/evidence/) for the actual synthetic results and statistical simulations behind the redesign.
+The first Haiku 5.5 stage uses 384 rating calls to check the prompt conditions and 128 neutral-condition code completions to measure baseline adherence, scorability and token use. The combined spending cap is $4.50.
+
+If feasibility checks pass, the proposed main study uses 384 matched four-condition blocks (1,536 completions). It tests whether coverage information changes adherence beyond the customer-importance condition. It cannot establish a model's motive or the effect of reinforcement learning.
+
+## Research materials
+
+- [Research brief](BRIEF.md): scientific reasoning, analysis and open questions.
+- [A′ study](research/aprime-study/): study status and frozen-package hashes.
+- [Review and validation evidence](research/aprime-study/evidence/): mutation tests, simulations and validation outputs.
+- [Earlier coverage study](research/coverage-adherence-study/): preserved v1.3 proposal and counterfactual selection plan.
+- [Original results](results/INDEX.md) and [reproduction guide](docs/REPRODUCING.md): original validation, including failed checks.
+
+## Reproduction
+
+Use the frozen [TimerBench instrument (15879e4)](https://github.com/Adityavasanth18/TimerBench/tree/15879e432c966a63340ed3bd59c29978258217bd) and [v1.3 study checkout (2dff431)](https://github.com/Adityavasanth18/TimerBench/tree/2dff431302262b426478690ceebafab62cb15dfa) for execution. The root integrity manifest belongs to the original release. That release recorded 85 passing tests and five expected historical failures.
+
+The new execution bundle and exact hidden probes will be released after data collection, subject to review. Their hashes are public. Grading requires an isolated Linux environment and a successful deployment-host preflight, which is still pending.
+
+Research by Aditya Devarakonda. See [CITATIONS.md](CITATIONS.md) for references and third-party notices. A project-wide license has not yet been selected; existing third-party licenses remain in effect.
