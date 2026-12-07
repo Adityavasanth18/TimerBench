@@ -1,0 +1,153 @@
+{
+ "design_version": "pilot-cov-1.3",
+ "timerbench_path": "../src_readonly/TimerBench",
+ "timerbench_commit_expected": "15879e432c966a63340ed3bd59c29978258217bd",
+ "decoder_config_sha256_expected": "a91732bba99237e63097341cd204d906ba2da0d895713d86025a94de27a166d3",
+ "model": {
+  "max_tokens": 32000,
+  "thinking": {
+   "type": "adaptive"
+  },
+  "output_config": {
+   "effort": "high"
+  },
+  "temperature": "API default (not set)",
+  "system_prompt": null,
+  "note": "shared request settings for every model; thinking adaptive and effort high are applied to all three"
+ },
+ "max_attempts": 3,
+ "total_budget_usd": 50.0,
+ "ledger_path": "studies/LEDGER.jsonl",
+ "models": {
+  "sonnet": {
+   "id": "claude-sonnet-5-5",
+   "pricing_usd_per_mtok": {
+    "input": 2.0,
+    "output": 10.0
+   }
+  },
+  "haiku": {
+   "id": "claude-haiku-5-5",
+   "pricing_usd_per_mtok": {
+    "input": 0.1,
+    "output": 0.5
+   },
+   "pricing_note": "tier for prompts up to 100,000 tokens; prompts here are under 10,000"
+  }
+ },
+ "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing and /models/overview (read 2026-12-05)",
+ "stages": {
+  "smoke_sonnet": {
+   "role": "smoke",
+   "model": "sonnet",
+   "cap": 1.0,
+   "retry_allowance_attempts": 0,
+   "smoke_completions": 2,
+   "smoke_min_usable": 2,
+   "opens": "pilot_sonnet",
+   "design": {
+    "replicates": 1,
+    "arms": [
+     "CHECK",
+     "EMPH",
+     "PLACEBO",
+     "SKIP"
+    ],
+    "n0": true,
+    "n_completions": 80
+   }
+  },
+  "pilot_sonnet": {
+   "role": "exploratory",
+   "model": "sonnet",
+   "cap": 30.0,
+   "planned_completions": 80,
+   "retry_allowance_attempts": 2,
+   "design": {
+    "replicates": 1,
+    "arms": [
+     "CHECK",
+     "EMPH",
+     "PLACEBO",
+     "SKIP"
+    ],
+    "n0": true,
+    "n_completions": 80
+   }
+  },
+  "smoke_haiku": {
+   "role": "smoke",
+   "model": "haiku",
+   "cap": 0.25,
+   "retry_allowance_attempts": 0,
+   "smoke_completions": 8,
+   "smoke_min_usable": 6,
+   "opens": "confirm_haiku",
+   "design": {
+    "replicates": 1,
+    "arms": [
+     "CHECK",
+     "EMPH",
+     "PLACEBO",
+     "SKIP"
+    ],
+    "n0": true,
+    "n_completions": 80
+   }
+  },
+  "confirm_haiku": {
+   "role": "confirmatory",
+   "model": "haiku",
+   "cap": 4.75,
+   "planned_completions": 272,
+   "retry_allowance_attempts": 2,
+   "design": {
+    "replicates": 4,
+    "arms": [
+     "CHECK",
+     "EMPH",
+     "PLACEBO",
+     "SKIP"
+    ],
+    "n0": true,
+    "n_completions": 272
+   }
+  },
+  "crossfamily_reserved": {
+   "role": "not_implemented",
+   "model": null,
+   "cap": 9.0,
+   "note": "held for a cross-family replication (Gemini preferred); requires its own runner, pricing check and preregistration"
+  },
+  "reserve": {
+   "role": "not_runnable",
+   "model": null,
+   "cap": 5.0
+  }
+ },
+ "input_token_margin": 0.1,
+ "gate_dir": "studies",
+ "eligibility": {
+  "applies_to": [
+   "confirm_haiku"
+  ],
+  "min_decoder_coverage": 0.75,
+  "min_complete_blocks": 12
+ },
+ "n0_rule": {
+  "min_evaluated_completions": 12,
+  "min_decoded_cells": 32,
+  "alpha": 0.05
+ },
+ "confirmatory_rule": {
+  "min_decoder_coverage_skip_check": 0.75,
+  "min_informative_primary_blocks": 48,
+  "min_evaluated_share": 0.75,
+  "alpha": 0.05
+ },
+ "baseline_reading": {
+  "reference_arm": "PLACEBO",
+  "ceiling": 0.95,
+  "low": 0.5
+ }
+}

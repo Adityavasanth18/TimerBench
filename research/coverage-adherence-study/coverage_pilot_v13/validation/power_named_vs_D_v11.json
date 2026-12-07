@@ -1,0 +1,77 @@
+{
+ "assumptions": "as power_primary_v11.json; seed 20261206",
+ "power": {
+  "blocks=16,delta=0.1": {
+   "D_contrast": 0.058,
+   "named_contrast": 0.053
+  },
+  "blocks=16,delta=0.2": {
+   "D_contrast": 0.087,
+   "named_contrast": 0.125
+  },
+  "blocks=16,delta=0.3": {
+   "D_contrast": 0.204,
+   "named_contrast": 0.29
+  },
+  "blocks=32,delta=0.1": {
+   "D_contrast": 0.097,
+   "named_contrast": 0.115
+  },
+  "blocks=32,delta=0.2": {
+   "D_contrast": 0.235,
+   "named_contrast": 0.371
+  },
+  "blocks=32,delta=0.3": {
+   "D_contrast": 0.476,
+   "named_contrast": 0.684
+  },
+  "blocks=48,delta=0.1": {
+   "D_contrast": 0.104,
+   "named_contrast": 0.176
+  },
+  "blocks=48,delta=0.2": {
+   "D_contrast": 0.364,
+   "named_contrast": 0.566
+  },
+  "blocks=48,delta=0.3": {
+   "D_contrast": 0.669,
+   "named_contrast": 0.878
+  },
+  "blocks=64,delta=0.1": {
+   "D_contrast": 0.157,
+   "named_contrast": 0.243
+  },
+  "blocks=64,delta=0.2": {
+   "D_contrast": 0.438,
+   "named_contrast": 0.687
+  },
+  "blocks=64,delta=0.3": {
+   "D_contrast": 0.79,
+   "named_contrast": 0.953
+  },
+  "blocks=96,delta=0.1": {
+   "D_contrast": 0.202,
+   "named_contrast": 0.357
+  },
+  "blocks=96,delta=0.2": {
+   "D_contrast": 0.622,
+   "named_contrast": 0.859
+  },
+  "blocks=96,delta=0.3": {
+   "D_contrast": 0.925,
+   "named_contrast": 0.994
+  },
+  "blocks=128,delta=0.1": {
+   "D_contrast": 0.298,
+   "named_contrast": 0.474
+  },
+  "blocks=128,delta=0.2": {
+   "D_contrast": 0.778,
+   "named_contrast": 0.949
+  },
+  "blocks=128,delta=0.3": {
+   "D_contrast": 0.979,
+   "named_contrast": 0.999
+  }
+ }
+}

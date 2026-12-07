@@ -1,0 +1,10 @@
+# Study outputs, secrets and local environments must never be committed.
+studies/
+**/studies/
+.grader/
+SECRET
+.venv/
+__pycache__/
+*.pyc
+.env
+*.lock

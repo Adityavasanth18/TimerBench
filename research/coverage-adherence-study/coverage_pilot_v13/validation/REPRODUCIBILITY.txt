@@ -1,0 +1,12 @@
+Checked 2026-12-05 (v1.2; unchanged in v1.3) in a Linux container (root), no model calls.
+
+1. Dependencies: python3 -m venv venvcheck && venvcheck/bin/pip install -r requirements.txt
+   env -i PATH=/usr/local/bin:/usr/bin:/bin venvcheck/bin/python -c "import anthropic, numpy"
+   -> anthropic 2.17.0, numpy 2.5.3; pilot.run.check_versions(['anthropic','numpy']) passes under env -i.
+
+2. Power simulations: python3 validation/power_v11.py --out-dir /tmp/power_repro   (43.7 s)
+   power_primary_v11.json      identical to the shipped file: True
+   power_named_vs_D_v11.json   identical to the shipped file: True
+
+3. Synthetic validation: sudo env -i PATH=... TIMERBENCH=... python3 validate.py -> validation/run.log,
+   validation/VALIDATION_REPORT.json

@@ -1,0 +1,30 @@
+{
+ "assumptions": {
+  "base_correct_nonconv": 0.85,
+  "undecodable": 0.05,
+  "block_logit_sd": 0.5,
+  "effect": "drop in P(correct) of the named non-conventional factor in SKIP only",
+  "test": "exact sign-flip (16 blocks), Monte Carlo 4000 patterns otherwise",
+  "alpha": 0.05,
+  "reps": 1000,
+  "seed": 20261205
+ },
+ "power": {
+  "blocks=16,delta=0.1": 0.056,
+  "blocks=16,delta=0.2": 0.102,
+  "blocks=16,delta=0.3": 0.237,
+  "blocks=16,delta=0.4": 0.365,
+  "blocks=32,delta=0.1": 0.084,
+  "blocks=32,delta=0.2": 0.211,
+  "blocks=32,delta=0.3": 0.448,
+  "blocks=32,delta=0.4": 0.696,
+  "blocks=48,delta=0.1": 0.113,
+  "blocks=48,delta=0.2": 0.342,
+  "blocks=48,delta=0.3": 0.633,
+  "blocks=48,delta=0.4": 0.888,
+  "blocks=64,delta=0.1": 0.15,
+  "blocks=64,delta=0.2": 0.459,
+  "blocks=64,delta=0.3": 0.786,
+  "blocks=64,delta=0.4": 0.955
+ }
+}

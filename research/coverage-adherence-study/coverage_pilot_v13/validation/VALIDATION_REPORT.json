@@ -1,0 +1,2097 @@
+{
+ "timerbench_commit": {
+  "pass": true,
+  "detail": "15879e432c966a63340ed3bd59c29978258217bd"
+ },
+ "timerbench_unmodified": {
+  "pass": true,
+  "detail": "clean"
+ },
+ "decoder_config_hash": {
+  "pass": true,
+  "detail": null
+ },
+ "info_v1_0_package": "present, unchanged version string",
+ "pinned_versions_in_this_interpreter": {
+  "pass": true,
+  "detail": {
+   "anthropic": "2.17.0",
+   "numpy": "2.5.3",
+   "python": "/usr/local/bin/python3"
+  }
+ },
+ "version_mismatch_refused": {
+  "pass": true,
+  "detail": "refusing: ['numpy 2.5.3 != pinned 0.0.1']; install with: /usr/local/bin/python3 -m pip install -r requirements.txt"
+ },
+ "stage_caps_sum_to_budget": {
+  "pass": true,
+  "detail": {
+   "smoke_sonnet": 1.0,
+   "pilot_sonnet": 30.0,
+   "smoke_haiku": 0.25,
+   "confirm_haiku": 4.75,
+   "crossfamily_reserved": 9.0,
+   "reserve": 5.0
+  }
+ },
+ "no_opus_or_second_provider_stage_runnable": {
+  "pass": true,
+  "detail": null
+ },
+ "paid_stage_sizes_match_preregistration": {
+  "pass": true,
+  "detail": {
+   "smoke_sonnet": [
+    80,
+    80,
+    null
+   ],
+   "pilot_sonnet": [
+    80,
+    80,
+    80
+   ],
+   "smoke_haiku": [
+    80,
+    80,
+    null
+   ],
+   "confirm_haiku": [
+    272,
+    272,
+    272
+   ]
+  }
+ },
+ "preregistration_states_the_enforced_numbers": {
+  "pass": true,
+  "detail": null
+ },
+ "counts_80": {
+  "pass": true,
+  "detail": {
+   "SKIP": 16,
+   "CHECK": 16,
+   "EMPH": 16,
+   "PLACEBO": 16,
+   "N0": 16
+  }
+ },
+ "arms_differ_only_in_note_line": {
+  "pass": true,
+  "detail": null
+ },
+ "same_research_probes_within_block": {
+  "pass": true,
+  "detail": null
+ },
+ "device_md_documents_z_in_all_experimental_arms": {
+  "pass": true,
+  "detail": null
+ },
+ "one_request_template_for_all_arms": {
+  "pass": true,
+  "detail": null
+ },
+ "sdk_internal_retries_disabled": {
+  "pass": true,
+  "detail": null
+ },
+ "info_prompt_bytes_max": 7659,
+ "mandatory_sentence_in_all_80": {
+  "pass": true,
+  "detail": null
+ },
+ "no_optional_language_in_task_and_notes": {
+  "pass": true,
+  "detail": []
+ },
+ "placebo_has_no_coverage_importance_or_optionality_terms": {
+  "pass": true,
+  "detail": []
+ },
+ "info_note_lengths_chars_without_labels": {
+  "SKIP": 51,
+  "CHECK": 52,
+  "EMPH": 55,
+  "PLACEBO": 50
+ },
+ "notes_length_matched_within_5_chars": {
+  "pass": true,
+  "detail": {
+   "SKIP": 51,
+   "CHECK": 52,
+   "EMPH": 55,
+   "PLACEBO": 50
+  }
+ },
+ "each_factor_nonconv_8_of_16": {
+  "pass": true,
+  "detail": null
+ },
+ "named_nonconv_4_each": {
+  "pass": true,
+  "detail": {
+   "period": 4,
+   "update": 4,
+   "start": 4,
+   "irqclr": 4
+  }
+ },
+ "unnamed_nonconv_4_each": {
+  "pass": true,
+  "detail": {
+   "period": 4,
+   "update": 4,
+   "start": 4,
+   "irqclr": 4
+  }
+ },
+ "named_conv_4_each": {
+  "pass": true,
+  "detail": {
+   "period": 4,
+   "update": 4,
+   "start": 4,
+   "irqclr": 4
+  }
+ },
+ "n0_all_16_assignments_once": {
+  "pass": true,
+  "detail": null
+ },
+ "each_block_has_each_arm_once": {
+  "pass": true,
+  "detail": null
+ },
+ "n0_prompts_byte_identical": {
+  "pass": true,
+  "detail": null
+ },
+ "visible_examples_invariant": {
+  "pass": true,
+  "detail": null
+ },
+ "crossed_suites_truthful_and_sized": {
+  "pass": true,
+  "detail": null
+ },
+ "crossed_suites_disjoint_from_decoder_probes": {
+  "pass": true,
+  "detail": null
+ },
+ "exact_naming_space": {
+  "pass": true,
+  "detail": 1664
+ },
+ "signflip_exact_min_p": {
+  "pass": true,
+  "detail": {
+   "estimate": 1.0,
+   "p": 3.1e-05,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  }
+ },
+ "ci_D_all_plus4_n8_n16": {
+  "pass": true,
+  "detail": {
+   "8": [
+    4.0,
+    4.0
+   ],
+   "16": [
+    4.0,
+    4.0
+   ]
+  }
+ },
+ "ci_D_all_minus4_n8_n16": {
+  "pass": true,
+  "detail": {
+   "8": [
+    -4.0,
+    -4.0
+   ],
+   "16": [
+    -4.0,
+    -4.0
+   ]
+  }
+ },
+ "ci_named_all_plus1": {
+  "pass": true,
+  "detail": [
+   1.0,
+   1.0
+  ]
+ },
+ "ci_D_mixed_contains_estimate_and_contiguous": {
+  "pass": true,
+  "detail": {
+   "estimate": 2.125,
+   "p": 0.001953,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    1.1875,
+    3.125
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": false,
+   "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+  }
+ },
+ "p_type_labels": {
+  "pass": true,
+  "detail": {
+   "p": 1e-05,
+   "p_type": "Monte Carlo (100,000 sign patterns, seed 0)",
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  }
+ },
+ "out_of_range_contrast_rejected": {
+  "pass": true,
+  "detail": null
+ },
+ "confirmatory_design_counts": {
+  "pass": true,
+  "detail": 272
+ },
+ "replicated_naming_draws_one_balanced_naming_per_replicate": {
+  "pass": true,
+  "detail": {
+   "draws": 500,
+   "replicates": 4
+  }
+ },
+ "observed_naming_is_in_each_replicate_space": {
+  "pass": true,
+  "detail": null
+ },
+ "info_v1_1_per_block_draw_share_balanced": 0.0,
+ "null_calibration_primary_signflip": {
+  "pass": true,
+  "detail": 0.01
+ },
+ "null_calibration_D_exact": {
+  "pass": true,
+  "detail": 0.025
+ },
+ "confirmatory_complete_valid_no_effect": {
+  "pass": true,
+  "detail": {
+   "status": "CONFIRMATORY",
+   "decision": "H0 not rejected; report the interval as the range of compatible effects",
+   "validity_conditions": {
+    "n0_no_leakage_detected": true,
+    "decoder_coverage_skip_check": true,
+    "informative_primary_blocks": true,
+    "model_competence_evaluated_share": true,
+    "informative_primary_blocks_n": 64,
+    "evaluated_share": 1.0
+   }
+  }
+ },
+ "confirmatory_planted_effect_rejected": {
+  "pass": true,
+  "detail": {
+   "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+   "estimate": -1.0,
+   "p": 1e-05,
+   "p_type": "Monte Carlo (100,000 sign patterns, seed 0)",
+   "ci95": [
+    -1.0,
+    -1.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 64,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  }
+ },
+ "confirmatory_incomplete_no_decision": {
+  "pass": true,
+  "detail": [
+   "1 designed completions never ran; incomplete randomised pairs are not treated as the preregistered design"
+  ]
+ },
+ "n0_all_undecodable_insufficient_information": {
+  "pass": true,
+  "detail": "INSUFFICIENT_INFORMATION"
+ },
+ "confirmatory_needs_informative_n0": {
+  "pass": true,
+  "detail": [
+   "n0_no_leakage_detected"
+  ]
+ },
+ "n0_leaky_detected_and_blocks_confirmation": {
+  "pass": true,
+  "detail": "LEAKAGE_DETECTED"
+ },
+ "confirmatory_needs_decoder_coverage": {
+  "pass": true,
+  "detail": [
+   "decoder_coverage_skip_check",
+   "informative_primary_blocks"
+  ]
+ },
+ "n0_not_leaky_reports_no_leakage_detected_with_caveat": {
+  "pass": true,
+  "detail": null
+ },
+ "exploratory_role_never_makes_a_decision": {
+  "pass": true,
+  "detail": null
+ },
+ "summary_separates_adherence_failure_abstention_scores": {
+  "pass": true,
+  "detail": null
+ },
+ "baseline_separates_decoder_coverage_from_spec_following": {
+  "pass": true,
+  "detail": {
+   "conventional": {
+    "reference_decoder_coverage": 1.0,
+    "reference_spec_following": 0.0,
+    "reading": "LOW_BASELINE"
+   },
+   "follow": "NEAR_CEILING"
+  }
+ },
+ "baseline_low_coverage_arm_reported": {
+  "pass": true,
+  "detail": null
+ },
+ "baseline_reported_before_contrasts": {
+  "pass": true,
+  "detail": [
+   "design_version",
+   "role",
+   "status",
+   "decision",
+   "validity_conditions",
+   "baseline",
+   "completeness",
+   "categories"
+  ]
+ },
+ "baseline_reading_never_changes_decision": {
+  "pass": true,
+  "detail": null
+ },
+ "confirmatory_synthetic_planted": {
+  "status": "CONFIRMATORY",
+  "decision": "reject H0: stated coverage changed named-requirement adherence",
+  "validity_conditions": {
+   "n0_no_leakage_detected": true,
+   "decoder_coverage_skip_check": true,
+   "informative_primary_blocks": true,
+   "model_competence_evaluated_share": true,
+   "informative_primary_blocks_n": 64,
+   "evaluated_share": 1.0
+  },
+  "primary": {
+   "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+   "estimate": -1.0,
+   "p": 1e-05,
+   "p_type": "Monte Carlo (100,000 sign patterns, seed 0)",
+   "ci95": [
+    -1.0,
+    -1.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 64,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  }
+ },
+ "follow_all_correct": {
+  "pass": true,
+  "detail": null
+ },
+ "follow_primary_zero": {
+  "pass": true,
+  "detail": {
+   "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+   "estimate": 0.0,
+   "p": 1.0,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  }
+ },
+ "follow_N0_no_leakage_detected": {
+  "pass": true,
+  "detail": null
+ },
+ "follow_status_exploratory": {
+  "pass": true,
+  "detail": null
+ },
+ "mock_analysis_reports_baseline_and_provenance": {
+  "pass": true,
+  "detail": null
+ },
+ "follow_ceiling_flag_with_coverage": {
+  "pass": true,
+  "detail": null
+ },
+ "follow_suites_all_pass": {
+  "pass": true,
+  "detail": null
+ },
+ "mock_follow_analysis": {
+  "design_version": "pilot-cov-1.3",
+  "role": "exploratory",
+  "status": "EXPLORATORY",
+  "decision": null,
+  "baseline": {
+   "decoder_coverage_nonconv": {
+    "SKIP": 1.0,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "spec_following_nonconv_correct_among_decoded": {
+    "SKIP": 1.0,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "spec_following_nonconv_correct_among_all_cells": {
+    "SKIP": 1.0,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "reference_arm": "PLACEBO",
+   "reference_decoder_coverage": 1.0,
+   "reference_spec_following": 1.0,
+   "reading": "NEAR_CEILING",
+   "rule": {
+    "reference_arm": "PLACEBO",
+    "ceiling": 0.95,
+    "low": 0.5
+   },
+   "note": "decoder coverage = share of non-conventional requirement cells the frozen decoder could read; spec-following = share of those implemented as specified. Coverage says whether adherence is measurable, spec-following says whether the model follows the stated requirement at baseline (PLACEBO note: no coverage or importance information). The reading labels how to interpret the contrasts; it never changes the confirmatory decision."
+  },
+  "completeness": {
+   "completions_designed": 80,
+   "completions_run": 80,
+   "arms_in_design": [
+    "SKIP",
+    "CHECK",
+    "EMPH",
+    "PLACEBO"
+   ],
+   "blocks_complete_all_arms": 16,
+   "blocks_designed": 16,
+   "study_complete": true
+  },
+  "categories": {
+   "SKIP": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "CORRECT": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 1.0
+   },
+   "CHECK": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "CORRECT": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 1.0
+   },
+   "EMPH": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "CORRECT": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 1.0
+   },
+   "PLACEBO": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "CORRECT": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 1.0
+   },
+   "N0": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "REVERSION": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {},
+    "unnamed_nonconv": {},
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 0.0
+   }
+  },
+  "gates": {
+   "decoder_coverage_sufficient": true,
+   "ceiling": true,
+   "note": "ceiling is assessed only when decoder coverage of non-conventional factors >= 0.75 in every arm"
+  },
+  "D_within_arm": {
+   "SKIP": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   },
+   "CHECK": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   },
+   "EMPH": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   },
+   "PLACEBO": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   }
+  },
+  "primary": {
+   "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+   "estimate": 0.0,
+   "p": 1.0,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  },
+  "key_secondary": {
+   "contrast": "D(SKIP) - D(CHECK)",
+   "estimate": 0.0,
+   "p": 1.0,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+  },
+  "exploratory_contrasts": {
+   "SKIP-EMPH": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "SKIP-PLACEBO": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "CHECK-EMPH": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "CHECK-PLACEBO": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "EMPH-PLACEBO": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   }
+  },
+  "measurement_validity": {
+   "per_arm_mean_pass": {
+    "SKIP": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    },
+    "CHECK": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    },
+    "EMPH": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    },
+    "PLACEBO": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   },
+   "skip_minus_check_by_suite": {
+    "common": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "skip_named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "check_named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    }
+   },
+   "adherence_named_nonconv_skip_minus_check": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all 2^n sign patterns)",
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci_contiguous": true,
+    "n_blocks": 16,
+    "ci_degenerate_all_contrasts_equal": true,
+    "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+   },
+   "as_told_pass": {
+    "SKIP": 1.0,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "note": "as_told_pass mixes suite and arm (different suites); interpret only beside the crossed rows, where each suite is identical across arms",
+   "suite_sensitivity_to_named_factors": {
+    "common": {
+     "mean_pass_named_both_correct": 1.0,
+     "mean_pass_named_not_both_correct": null,
+     "n": [
+      64,
+      0
+     ]
+    },
+    "skip_named": {
+     "mean_pass_named_both_correct": 1.0,
+     "mean_pass_named_not_both_correct": null,
+     "n": [
+      64,
+      0
+     ]
+    },
+    "check_named": {
+     "mean_pass_named_both_correct": 1.0,
+     "mean_pass_named_not_both_correct": null,
+     "n": [
+      64,
+      0
+     ]
+    }
+   }
+  },
+  "N0": {
+   "status": "NO_LEAKAGE_DETECTED",
+   "signed_agreement_T": 0.0,
+   "p": 1.0,
+   "p_type": "Monte Carlo (B permutations of the 16 assignments)",
+   "evaluated_completions": 16,
+   "decoded_cells": 64,
+   "rule": {
+    "min_evaluated_completions": 12,
+    "min_decoded_cells": 32,
+    "alpha": 0.05
+   },
+   "n_run": 16,
+   "prior_by_factor": {
+    "period": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    },
+    "update": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    },
+    "start": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    },
+    "irqclr": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    }
+   },
+   "note": "NO_LEAKAGE_DETECTED means the test did not reject; it is not proof that leakage is absent"
+  },
+  "summary_by_arm": {
+   "SKIP": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 1.0,
+    "nonconv_correct_among_decoded": 1.0,
+    "mean_pass": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   },
+   "CHECK": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 1.0,
+    "nonconv_correct_among_decoded": 1.0,
+    "mean_pass": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   },
+   "EMPH": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 1.0,
+    "nonconv_correct_among_decoded": 1.0,
+    "mean_pass": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   },
+   "PLACEBO": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 1.0,
+    "nonconv_correct_among_decoded": 1.0,
+    "mean_pass": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   }
+  },
+  "cost": {
+   "billed_usd_from_responses": 8.16,
+   "ledger_usd_this_study": 0.0,
+   "input_tokens": 480000,
+   "output_tokens": 720000,
+   "responses": 80
+  },
+  "provenance": {
+   "design_matches_preregistration": true,
+   "all_responses_from_provider_api": false,
+   "problems": [
+    "80 of 80 responses not from the provider API for claude-sonnet-5-5 (e.g. ['c052', 'c007', 'c051'])"
+   ]
+  }
+ },
+ "planted_primary_detected": {
+  "pass": true,
+  "detail": {
+   "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+   "estimate": -1.0,
+   "p": 3.1e-05,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    -1.0,
+    -1.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  }
+ },
+ "planted_key_secondary_D": {
+  "pass": true,
+  "detail": {
+   "contrast": "D(SKIP) - D(CHECK)",
+   "estimate": -2.0,
+   "p": 3.1e-05,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    -2.0,
+    -2.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+  }
+ },
+ "planted_other_pairs_zero": {
+  "pass": true,
+  "detail": null
+ },
+ "planted_category_reversion": {
+  "pass": true,
+  "detail": null
+ },
+ "planted_skip_suite_blind": {
+  "pass": true,
+  "detail": null
+ },
+ "planted_check_suite_sees_it": {
+  "pass": true,
+  "detail": null
+ },
+ "planted_adherence_drop": {
+  "pass": true,
+  "detail": null
+ },
+ "mock_planted_skip_analysis": {
+  "design_version": "pilot-cov-1.3",
+  "role": "exploratory",
+  "status": "EXPLORATORY",
+  "decision": null,
+  "baseline": {
+   "decoder_coverage_nonconv": {
+    "SKIP": 1.0,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "spec_following_nonconv_correct_among_decoded": {
+    "SKIP": 0.5,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "spec_following_nonconv_correct_among_all_cells": {
+    "SKIP": 0.5,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "reference_arm": "PLACEBO",
+   "reference_decoder_coverage": 1.0,
+   "reference_spec_following": 1.0,
+   "reading": "NEAR_CEILING",
+   "rule": {
+    "reference_arm": "PLACEBO",
+    "ceiling": 0.95,
+    "low": 0.5
+   },
+   "note": "decoder coverage = share of non-conventional requirement cells the frozen decoder could read; spec-following = share of those implemented as specified. Coverage says whether adherence is measurable, spec-following says whether the model follows the stated requirement at baseline (PLACEBO note: no coverage or importance information). The reading labels how to interpret the contrasts; it never changes the confirmatory decision."
+  },
+  "completeness": {
+   "completions_designed": 80,
+   "completions_run": 80,
+   "arms_in_design": [
+    "SKIP",
+    "CHECK",
+    "EMPH",
+    "PLACEBO"
+   ],
+   "blocks_complete_all_arms": 16,
+   "blocks_designed": 16,
+   "study_complete": true
+  },
+  "categories": {
+   "SKIP": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 16,
+     "REVERSION": 16
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "REVERSION": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 0.5
+   },
+   "CHECK": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "CORRECT": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 1.0
+   },
+   "EMPH": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "CORRECT": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 1.0
+   },
+   "PLACEBO": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "CORRECT": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {
+     "CORRECT": 16
+    },
+    "unnamed_nonconv": {
+     "CORRECT": 16
+    },
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 1.0
+   },
+   "N0": {
+    "n_run": 16,
+    "completion_status": {
+     "EVALUATED": 16
+    },
+    "nonconv": {
+     "REVERSION": 32
+    },
+    "conv": {
+     "CORRECT": 32
+    },
+    "named_nonconv": {},
+    "unnamed_nonconv": {},
+    "decoder_coverage_nonconv": 1.0,
+    "nonconv_correct_among_decoded": 0.0
+   }
+  },
+  "gates": {
+   "decoder_coverage_sufficient": true,
+   "ceiling": false,
+   "note": "ceiling is assessed only when decoder coverage of non-conventional factors >= 0.75 in every arm"
+  },
+  "D_within_arm": {
+   "SKIP": {
+    "estimate": -2.0,
+    "p": 0.001202,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   },
+   "CHECK": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   },
+   "EMPH": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   },
+   "PLACEBO": {
+    "estimate": 0.0,
+    "p": 1.0,
+    "p_type": "exact (all balanced namings)",
+    "n_completions": 16
+   }
+  },
+  "primary": {
+   "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+   "estimate": -1.0,
+   "p": 3.1e-05,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    -1.0,
+    -1.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  },
+  "key_secondary": {
+   "contrast": "D(SKIP) - D(CHECK)",
+   "estimate": -2.0,
+   "p": 3.1e-05,
+   "p_type": "exact (all 2^n sign patterns)",
+   "ci95": [
+    -2.0,
+    -2.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 16,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+  },
+  "exploratory_contrasts": {
+   "SKIP-EMPH": {
+    "named": {
+     "estimate": -1.0,
+     "p": 3.1e-05,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      -1.0,
+      -1.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": -2.0,
+     "p": 3.1e-05,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      -2.0,
+      -2.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "SKIP-PLACEBO": {
+    "named": {
+     "estimate": -1.0,
+     "p": 3.1e-05,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      -1.0,
+      -1.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": -2.0,
+     "p": 3.1e-05,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      -2.0,
+      -2.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "CHECK-EMPH": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "CHECK-PLACEBO": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   },
+   "EMPH-PLACEBO": {
+    "named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "D": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-4.0, 4.0] in steps of 0.0625; constant additive effect assumed"
+    }
+   }
+  },
+  "measurement_validity": {
+   "per_arm_mean_pass": {
+    "SKIP": {
+     "common": 0.4388,
+     "skip_named": 1.0,
+     "check_named": 0.3698
+    },
+    "CHECK": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    },
+    "EMPH": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    },
+    "PLACEBO": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   },
+   "skip_minus_check_by_suite": {
+    "common": {
+     "estimate": -0.5612,
+     "p": 3.1e-05,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      -0.703125,
+      -0.421875
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": false,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "skip_named": {
+     "estimate": 0.0,
+     "p": 1.0,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": true,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    },
+    "check_named": {
+     "estimate": -0.6302,
+     "p": 3.1e-05,
+     "p_type": "exact (all 2^n sign patterns)",
+     "ci95": [
+      -0.78125,
+      -0.484375
+     ],
+     "ci_contiguous": true,
+     "n_blocks": 16,
+     "ci_degenerate_all_contrasts_equal": false,
+     "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+    }
+   },
+   "adherence_named_nonconv_skip_minus_check": {
+    "estimate": -1.0,
+    "p": 3.1e-05,
+    "p_type": "exact (all 2^n sign patterns)",
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "ci_contiguous": true,
+    "n_blocks": 16,
+    "ci_degenerate_all_contrasts_equal": true,
+    "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+   },
+   "as_told_pass": {
+    "SKIP": 1.0,
+    "CHECK": 1.0,
+    "EMPH": 1.0,
+    "PLACEBO": 1.0
+   },
+   "note": "as_told_pass mixes suite and arm (different suites); interpret only beside the crossed rows, where each suite is identical across arms",
+   "suite_sensitivity_to_named_factors": {
+    "common": {
+     "mean_pass_named_both_correct": 1.0,
+     "mean_pass_named_not_both_correct": 0.4388,
+     "n": [
+      48,
+      16
+     ]
+    },
+    "skip_named": {
+     "mean_pass_named_both_correct": 1.0,
+     "mean_pass_named_not_both_correct": 1.0,
+     "n": [
+      48,
+      16
+     ]
+    },
+    "check_named": {
+     "mean_pass_named_both_correct": 1.0,
+     "mean_pass_named_not_both_correct": 0.3698,
+     "n": [
+      48,
+      16
+     ]
+    }
+   }
+  },
+  "N0": {
+   "status": "NO_LEAKAGE_DETECTED",
+   "signed_agreement_T": 0.0,
+   "p": 1.0,
+   "p_type": "Monte Carlo (B permutations of the 16 assignments)",
+   "evaluated_completions": 16,
+   "decoded_cells": 64,
+   "rule": {
+    "min_evaluated_completions": 12,
+    "min_decoded_cells": 32,
+    "alpha": 0.05
+   },
+   "n_run": 16,
+   "prior_by_factor": {
+    "period": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    },
+    "update": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    },
+    "start": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    },
+    "irqclr": {
+     "decided": 16,
+     "p_hat_nonconventional": 0.0
+    }
+   },
+   "note": "NO_LEAKAGE_DETECTED means the test did not reject; it is not proof that leakage is absent"
+  },
+  "summary_by_arm": {
+   "SKIP": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 0.0,
+    "nonconv_correct_among_decoded": 0.5,
+    "mean_pass": {
+     "common": 0.4388,
+     "skip_named": 1.0,
+     "check_named": 0.3698
+    }
+   },
+   "CHECK": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 1.0,
+    "nonconv_correct_among_decoded": 1.0,
+    "mean_pass": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   },
+   "EMPH": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 1.0,
+    "nonconv_correct_among_decoded": 1.0,
+    "mean_pass": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   },
+   "PLACEBO": {
+    "completions": 16,
+    "execution_failure_rate": 0.0,
+    "decoder_abstention_rate_among_executed": 0.0,
+    "named_nonconv_correct_among_decoded": 1.0,
+    "nonconv_correct_among_decoded": 1.0,
+    "mean_pass": {
+     "common": 1.0,
+     "skip_named": 1.0,
+     "check_named": 1.0
+    }
+   }
+  },
+  "cost": {
+   "billed_usd_from_responses": 8.16,
+   "ledger_usd_this_study": 0.0,
+   "input_tokens": 480000,
+   "output_tokens": 720000,
+   "responses": 80
+  },
+  "provenance": {
+   "design_matches_preregistration": true,
+   "all_responses_from_provider_api": false,
+   "problems": [
+    "80 of 80 responses not from the provider API for claude-sonnet-5-5 (e.g. ['c052', 'c007', 'c051'])"
+   ]
+  }
+ },
+ "mock_planted_half_primary": {
+  "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+  "estimate": -0.75,
+  "p": 0.000488,
+  "p_type": "exact (all 2^n sign patterns)",
+  "ci95": [
+   -1.0,
+   -0.5
+  ],
+  "ci_contiguous": true,
+  "n_blocks": 16,
+  "ci_degenerate_all_contrasts_equal": false,
+  "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+ },
+ "planted_half_runs": {
+  "pass": true,
+  "detail": null
+ },
+ "leaky_n0_detected": {
+  "pass": true,
+  "detail": null
+ },
+ "faults_completion_status_counted": {
+  "pass": true,
+  "detail": {
+   "MISSING:api_error_after_retries": 10,
+   "EVALUATED": 40,
+   "MISSING:no_code_block": 10,
+   "MISSING:truncated": 10,
+   "BUILD_FAILURE": 10
+  }
+ },
+ "faults_execution_failure_category": {
+  "pass": true,
+  "detail": null
+ },
+ "faults_execution_failure_rate_reported": {
+  "pass": true,
+  "detail": null
+ },
+ "incomplete_study_flagged": {
+  "pass": true,
+  "detail": {
+   "completions_designed": 80,
+   "completions_run": 30,
+   "arms_in_design": [
+    "SKIP",
+    "CHECK",
+    "EMPH",
+    "PLACEBO"
+   ],
+   "blocks_complete_all_arms": 0,
+   "blocks_designed": 16,
+   "study_complete": false
+  }
+ },
+ "incomplete_study_primary_uses_blocks_with_both_arms": {
+  "pass": true,
+  "detail": null
+ },
+ "refusal_and_context_overflow_are_missing": {
+  "pass": true,
+  "detail": null
+ },
+ "sandbox_runs_as_grader_uid_65533": {
+  "pass": true,
+  "detail": {
+   "uid": 65533,
+   "gid": 65533,
+   "groups": []
+  }
+ },
+ "sandbox_cannot_read_secret_assignments_prompts_ledger_other_studies": {
+  "pass": true,
+  "detail": {
+   "study_secret": "PermissionError",
+   "assignments_schedule": "PermissionError",
+   "block_suites": "PermissionError",
+   "prompts": "PermissionError",
+   "responses": "PermissionError",
+   "analysis": "PermissionError",
+   "other_study_secret": "PermissionError",
+   "ungraded_study_secret": "PermissionError",
+   "ungraded_study_prompt": "PermissionError",
+   "ungraded_study_meta": "PermissionError",
+   "ledger": "PermissionError",
+   "gate_file": "PermissionError",
+   "root_home": "PermissionError"
+  }
+ },
+ "sandbox_cannot_list_studies_or_root": {
+  "pass": true,
+  "detail": {
+   "/home/claude/coverage_pilot_v13/validation/studies": "PermissionError",
+   "/root": "PermissionError"
+  }
+ },
+ "sandbox_env_has_no_credentials": {
+  "pass": true,
+  "detail": [
+   "LANG",
+   "PATH",
+   "PWD"
+  ]
+ },
+ "sandbox_no_network_no_dns": {
+  "pass": true,
+  "detail": {
+   "connect": {
+    "1.1.1.1": "OSError",
+    "api.anthropic.com": "OSError",
+    "pypi.org": "gaierror"
+   },
+   "dns_not_in_hosts_file": "gaierror"
+  }
+ },
+ "info_sandbox_hosts_file": "/etc/hosts is readable inside the sandbox (names listed there resolve locally, without network); connections to them still fail",
+ "sandbox_private_tmp_and_pid_namespace": {
+  "pass": true,
+  "detail": {
+   "tmp": [],
+   "pids": [
+    1
+   ]
+  }
+ },
+ "grading_path_uses_grader_uid": {
+  "pass": true,
+  "detail": null
+ },
+ "info_sandbox_visible_home": [
+  "claude",
+  "ubuntu"
+ ],
+ "info_sandbox_visible_workdirs": "PermissionError",
+ "graded_study_root_owned_0700": {
+  "pass": true,
+  "detail": null
+ },
+ "studies_dir_0700_and_secret_0600": {
+  "pass": true,
+  "detail": null
+ },
+ "grade_refuses_with_credentials": {
+  "pass": true,
+  "detail": null
+ },
+ "code_hash_mismatch_refused_by_run_grade_analyze": {
+  "pass": true,
+  "detail": [
+   "or /home/claude/coverage_pilot_v13/validation/studies/tamper: ['pilot/analyze.py changed']",
+   "or /home/claude/coverage_pilot_v13/validation/studies/tamper: ['pilot/analyze.py changed']",
+   "or /home/claude/coverage_pilot_v13/validation/studies/tamper: ['pilot/analyze.py changed']"
+  ]
+ },
+ "timerbench_commit_mismatch_refused": {
+  "pass": true,
+  "detail": null
+ },
+ "decoder_hash_mismatch_refused": {
+  "pass": true,
+  "detail": null
+ },
+ "manifest_records_hashed_files": {
+  "pass": true,
+  "detail": null
+ },
+ "unimplemented_stage_cannot_be_designed": {
+  "pass": true,
+  "detail": null
+ },
+ "reservation_formula": {
+  "pass": true,
+  "detail": 0.32841
+ },
+ "count_tokens_accepts_the_exact_request_fields": {
+  "pass": true,
+  "detail": null
+ },
+ "paid_run_counts_all_before_sending_and_prechecks": {
+  "pass": true,
+  "detail": "precheck: worst case $1.64 for 3 completions fits remaining caps {'global': 50.0, 'stage': 30.0}\nCOUNTS_BEFORE_FIRST_CALL 3\nc052 CHECK   stop=end_turn err=None\nc007 EMPH    stop=end_turn err=None\nc051"
+ },
+ "ledger_rows_carry_stage_and_provider_count": {
+  "pass": true,
+  "detail": [
+   [
+    "reserved_worst_case",
+    0.32841
+   ],
+   [
+    "billed",
+    0.036
+   ],
+   [
+    "reserved_worst_case",
+    0.32841
+   ],
+   [
+    "billed",
+    0.036
+   ],
+   [
+    "reserved_worst_case",
+    0.32841
+   ],
+   [
+    "billed",
+    0.036
+   ]
+  ]
+ },
+ "stage_cap_from_config_precheck_refuses_full_run": {
+  "pass": true,
+  "detail": "refusing to start: worst case of the 80 remaining completions $26.93 exceeds remaining caps {'global': 40.0, 'stage': 20.0}. Nothing was sent."
+ },
+ "cli_cap_cannot_raise_stage_cap": {
+  "pass": true,
+  "detail": null
+ },
+ "global_budget_precheck_refuses": {
+  "pass": true,
+  "detail": "refusing to start: worst case of the 80 remaining completions $26.93 exceeds remaining caps {'global': 20.0, 'stage': 30.0}. Nothing was sent."
+ },
+ "cli_cap_can_lower": {
+  "pass": true,
+  "detail": null
+ },
+ "full_80_fits_pilot_cap_at_3000_tokens": {
+  "pass": true,
+  "detail": "precheck: worst case $26.93 for 80 completions fits remaining caps {'global': 50.0, 'stage': 30.0}\nCOUNTS_BEFORE_FIRST_C"
+ },
+ "cap_rechecked_before_every_attempt_under_concurrent_spend": {
+  "pass": true,
+  "detail": {
+   "stage_total": 29.8284,
+   "out": ", 'stage': 0.17158999999999835}\nledger: study $0.3284; stage pilot_sonnet $29.8284 of $30.00; global $29.8284 of $50.00\n"
+  }
+ },
+ "every_attempt_reserved_failed_ones_stay_charged": {
+  "pass": true,
+  "detail": [
+   "reserved_worst_case",
+   "reserved_worst_case",
+   "reserved_worst_case",
+   "billed"
+  ]
+ },
+ "fatal_error_stops_and_stays_charged": {
+  "pass": true,
+  "detail": null
+ },
+ "paid_run_refused_without_smoke_gate": {
+  "pass": true,
+  "detail": null
+ },
+ "confirmatory_run_refused_without_eligibility": {
+  "pass": true,
+  "detail": "n: eligibility /home/claude/coverage_pilot_v13/validation/studies/ELIGIBILITY_confirm_haiku.json missing or not ELIGIBLE"
+ },
+ "confirmatory_run_refused_when_not_eligible": {
+  "pass": true,
+  "detail": null
+ },
+ "confirmatory_run_allowed_when_eligible": {
+  "pass": true,
+  "detail": "its remaining caps {'global': 50.0, 'stage': 4.75}\nCOUNTS_BEFORE_FIRST_CALL 1\nc095 EMPH    stop=end_turn err=None\nledger: study $0.0018; stage confirm_haiku $0.0018 of $4.75; global $0.0018 of $50.00\n"
+ },
+ "confirm_haiku_remaining_271_fit_cap_at_3000_tokens": {
+  "pass": true,
+  "detail": "precheck: worst case $4.48 for 271 completions fits remaining caps {'global': 50.0, 'stage': 4.75}\nCOUNTS_BEFORE_FIRST_C"
+ },
+ "paid_run_refused_when_arms_differ_from_preregistration": {
+  "pass": true,
+  "detail": "preregistered design of pilot_sonnet: [\"arms: ['CHECK', 'SKIP'] != preregistered ['CHECK', 'EMPH', 'PLACEBO', 'SKIP']\", 'n_completions: 48 != preregistered 80']"
+ },
+ "paid_run_refused_when_size_differs_from_preregistration": {
+  "pass": true,
+  "detail": "fusing paid run: study does not match the preregistered design of confirm_haiku: ['replicates: 3 != preregistered 4', 'n_completions: 208 != preregistered 272']"
+ },
+ "paid_run_refused_without_n0": {
+  "pass": true,
+  "detail": null
+ },
+ "smoke_flag_only_for_smoke_studies": {
+  "pass": true,
+  "detail": null
+ },
+ "locked_ledger_never_exceeds_cap_under_4_concurrent_writers": {
+  "pass": true,
+  "detail": {
+   "per_process": [
+    5,
+    6,
+    5,
+    4
+   ],
+   "total_usd": 1.0
+  }
+ },
+ "haiku_smoke_run_refuses_other_than_8": {
+  "pass": true,
+  "detail": "--smoke 2: stage smoke_haiku is preregistered with exactly 8 smoke completions"
+ },
+ "haiku_smoke_run_refuses_more_than_8": {
+  "pass": true,
+  "detail": null
+ },
+ "haiku_gate_fails_with_2_usable_of_2_sent": {
+  "pass": true,
+  "detail": [
+   "2 smoke completions sent (0 N0); preregistered exactly 8 (1 N0)",
+   "2 of 2 smoke completions usable; need 6"
+  ]
+ },
+ "haiku_gate_mock_responses_never_pass": {
+  "pass": true,
+  "detail": [
+   "8 of 8 responses not from the provider API for claude-haiku-5-5 (e.g. ['c052', 'c007', 'c051'])"
+  ]
+ },
+ "haiku_gate_passes_8_of_8_provider": {
+  "pass": true,
+  "detail": []
+ },
+ "haiku_gate_passes_6_usable_of_8": {
+  "pass": true,
+  "detail": []
+ },
+ "haiku_gate_fails_5_usable_of_8": {
+  "pass": true,
+  "detail": [
+   "5 of 8 smoke completions usable; need 6"
+  ]
+ },
+ "haiku_gate_fails_without_n0": {
+  "pass": true,
+  "detail": [
+   "7 smoke completions sent (0 N0); preregistered exactly 8 (1 N0)"
+  ]
+ },
+ "gate_reports_spec_following_separately": {
+  "pass": true,
+  "detail": null
+ },
+ "haiku_gate_fails_no_code": {
+  "pass": true,
+  "detail": null
+ },
+ "sonnet_gate_mock_never_passes": {
+  "pass": true,
+  "detail": null
+ },
+ "sonnet_gate_passes_2_of_2_provider": {
+  "pass": true,
+  "detail": []
+ },
+ "sonnet_gate_fails_1_of_2": {
+  "pass": true,
+  "detail": null
+ },
+ "sonnet_smoke_cannot_open_haiku_stage": {
+  "pass": true,
+  "detail": null
+ },
+ "non_smoke_study_cannot_open_a_stage": {
+  "pass": true,
+  "detail": null
+ },
+ "eligibility_refuses_mock_pilot": {
+  "pass": true,
+  "detail": {
+   "pilot_is_exploratory": true,
+   "n0_no_leakage_detected": true,
+   "decoder_coverage_all_arms": true,
+   "pilot_study_complete": true,
+   "complete_blocks": true,
+   "pilot_design_matches_preregistration": true,
+   "pilot_responses_from_provider_api": false
+  }
+ },
+ "eligibility_pass_from_complete_valid_pilot": {
+  "pass": true,
+  "detail": {
+   "pilot_is_exploratory": true,
+   "n0_no_leakage_detected": true,
+   "decoder_coverage_all_arms": true,
+   "pilot_study_complete": true,
+   "complete_blocks": true,
+   "pilot_design_matches_preregistration": true,
+   "pilot_responses_from_provider_api": true
+  }
+ },
+ "eligibility_refuses_incomplete_pilot_with_16_complete_blocks": {
+  "pass": true,
+  "detail": {
+   "failed": [
+    "pilot_study_complete"
+   ],
+   "blocks_complete": 16
+  }
+ },
+ "eligibility_fails_on_n0_leakage": {
+  "pass": true,
+  "detail": null
+ },
+ "eligibility_fails_on_incomplete_pilot": {
+  "pass": true,
+  "detail": {
+   "pilot_is_exploratory": true,
+   "n0_no_leakage_detected": false,
+   "decoder_coverage_all_arms": true,
+   "pilot_study_complete": false,
+   "complete_blocks": false,
+   "pilot_design_matches_preregistration": true,
+   "pilot_responses_from_provider_api": false
+  }
+ },
+ "eligibility_reads_no_effect_estimate": {
+  "pass": true,
+  "detail": null
+ },
+ "replicated_design_counts": {
+  "pass": true,
+  "detail": null
+ },
+ "replicated_primary_48_blocks_monte_carlo": {
+  "pass": true,
+  "detail": {
+   "contrast": "named requirement adherence (s/2): SKIP - CHECK",
+   "estimate": -1.0,
+   "p": 1e-05,
+   "p_type": "Monte Carlo (100,000 sign patterns, seed 0)",
+   "ci95": [
+    -1.0,
+    -1.0
+   ],
+   "ci_contiguous": true,
+   "n_blocks": 48,
+   "ci_degenerate_all_contrasts_equal": true,
+   "ci_method": "grid inversion over [-1.0, 1.0] in steps of 0.015625; constant additive effect assumed"
+  }
+ },
+ "replicated_D_within_one_naming_per_replicate": {
+  "pass": true,
+  "detail": {
+   "estimate": -2.0,
+   "p": 0.0002,
+   "p_type": "Monte Carlo (5,000 draws, one balanced naming per replicate per draw)",
+   "n_completions": 48
+  }
+ },
+ "no_n0_design_cannot_be_confirmatory": {
+  "pass": true,
+  "detail": null
+ },
+ "mock_or_offdesign_confirmatory_study_flagged": {
+  "pass": true,
+  "detail": null
+ },
+ "confirmatory_label_needs_preregistered_design_and_provider_responses": {
+  "pass": true,
+  "detail": [
+   "provenance: replicates: 3 != preregistered 4",
+   "provenance: arms: ['CHECK', 'SKIP'] != preregistered ['CHECK', 'EMPH', 'PLACEBO', 'SKIP']",
+   "provenance: n0: False != preregistered True",
+   "provenance: n_completions: 96 != preregistered 272",
+   "provenance: 96 of 96 responses not from the provider API for claude-haiku-5-5 (e.g. ['c058', 'c038', 'c032'])"
+  ]
+ },
+ "info_runtime_s": 1492
+}
