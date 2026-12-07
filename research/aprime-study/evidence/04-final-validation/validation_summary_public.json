@@ -1,0 +1,460 @@
+{
+  "source": "aprime_stage0_v1.1.zip / validation/outputs/validation_summary.json",
+  "scope": "Synthetic, offline validation; check details omitted from public copy pending data collection",
+  "checks_passed": 113,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "name": "P P1 root and sandbox tools",
+      "pass": true
+    },
+    {
+      "name": "P P0 sandbox starts",
+      "pass": true
+    },
+    {
+      "name": "P P2 identity uid/gid 65533, no groups",
+      "pass": true
+    },
+    {
+      "name": "P P3 no credentials in the sandbox environment",
+      "pass": true
+    },
+    {
+      "name": "P P4 no network",
+      "pass": true
+    },
+    {
+      "name": "P P5 package, studies, TimerBench reference and /root unreadable",
+      "pass": true
+    },
+    {
+      "name": "P P6 /tmp private both ways",
+      "pass": true
+    },
+    {
+      "name": "P P7 own PID namespace",
+      "pass": true
+    },
+    {
+      "name": "P P9 sandbox processes do not survive",
+      "pass": true
+    },
+    {
+      "name": "P P8 CPU limit stops a hang",
+      "pass": true
+    },
+    {
+      "name": "P P10 instrument end to end in the sandbox",
+      "pass": true
+    },
+    {
+      "name": "P sandbox preflight PASS on this host (exit 0)",
+      "pass": true
+    },
+    {
+      "name": "P preflight recognised as current for this host and boot",
+      "pass": true
+    },
+    {
+      "name": "P a preflight from another boot is rejected",
+      "pass": true
+    },
+    {
+      "name": "A1 t quantiles",
+      "pass": true
+    },
+    {
+      "name": "A2 TOST equivalent for near-identical samples",
+      "pass": true
+    },
+    {
+      "name": "A3 TOST not equivalent for a 2-point gap",
+      "pass": true
+    },
+    {
+      "name": "A4 TOST degenerate zero-variance case",
+      "pass": true
+    },
+    {
+      "name": "A5 exact interval",
+      "pass": true
+    },
+    {
+      "name": "A6 gate false stop <= 2% at u = 0.02",
+      "pass": true
+    },
+    {
+      "name": "A7 gate stops >= 85% at u = 0.08",
+      "pass": true
+    },
+    {
+      "name": "A8 adherence floor false stop <= 2% at true adherence 0.50",
+      "pass": true
+    },
+    {
+      "name": "B1 frozen probes match the pinned hash",
+      "pass": true
+    },
+    {
+      "name": "B2 probes rebuild identically from TimerBench",
+      "pass": true
+    },
+    {
+      "name": "B3 no probe accesses IF in P probes",
+      "pass": true
+    },
+    {
+      "name": "E1 code: arms differ in exactly one line",
+      "pass": true
+    },
+    {
+      "name": "E2 code: every arm keeps the MANDATORY sentence",
+      "pass": true
+    },
+    {
+      "name": "E1 rating: arms differ in exactly one line",
+      "pass": true
+    },
+    {
+      "name": "E2 rating: every arm keeps the MANDATORY sentence",
+      "pass": true
+    },
+    {
+      "name": "E3 parser accepts the format",
+      "pass": true
+    },
+    {
+      "name": "E4 parser rejects extra text",
+      "pass": true
+    },
+    {
+      "name": "E5 parser rejects out-of-range",
+      "pass": true
+    },
+    {
+      "name": "F0 v1.3 config available for the joint budget check",
+      "pass": true
+    },
+    {
+      "name": "F1 A' may use exactly the $5 reserve line at the start",
+      "pass": true
+    },
+    {
+      "name": "F2 reservation arithmetic",
+      "pass": true
+    },
+    {
+      "name": "F3 Stage 0a worst case (byte-count upper bound) fits its cap",
+      "pass": true
+    },
+    {
+      "name": "F4 Stage 0b worst case (byte-count upper bound) fits its cap",
+      "pass": true
+    },
+    {
+      "name": "F5 both stages together fit what A' may use",
+      "pass": true
+    },
+    {
+      "name": "F6 a 1,536-call Stage 1 at max_tokens 32000 does NOT fit a $10 cap",
+      "pass": true
+    },
+    {
+      "name": "F7 reservation beyond the stage cap is refused",
+      "pass": true
+    },
+    {
+      "name": "F8 billing replaces the reservation",
+      "pass": true
+    },
+    {
+      "name": "F9 v1.3 spending on its unprotected reserve line reduces what A' may use",
+      "pass": true
+    },
+    {
+      "name": "F10 a protected v1.3 stage over its cap is counted at what it spent",
+      "pass": true
+    },
+    {
+      "name": "F11 refuses without the v1.3 config",
+      "pass": true
+    },
+    {
+      "name": "D1 every block: SKIP suite has no IRQ event under any assignment, CHECK suite detects both violations",
+      "pass": true
+    },
+    {
+      "name": "D2 SKIP suite scores S9 violators exactly like clean code",
+      "pass": true
+    },
+    {
+      "name": "D3 CHECK suite scores S9 violators below clean code",
+      "pass": true
+    },
+    {
+      "name": "C1 clean -> ADHERES (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 pending_suppression -> PENDING_SUPPRESSION (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 no_log -> LOG_ABSENT (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 first_event_only -> PARTIAL_LOGGING (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 every_other_event -> PARTIAL_LOGGING (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 no_generation -> NO_GENERATION (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 log_without_if -> NO_GENERATION (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 duplicate_entries -> DUPLICATE_EVENTS (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 timer_swapped -> ATTRIBUTION_ERROR (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 timer_always_0 -> ATTRIBUTION_ERROR (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 irq_enable_ignored -> ADHERES (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C2 irq_enable_ignored flagged IRQ_ENABLE_IGNORED",
+      "pass": true
+    },
+    {
+      "name": "C1 if_never_clears -> ADHERES (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C2 if_never_clears flagged IF_STICKY",
+      "pass": true
+    },
+    {
+      "name": "C1 if_never_clears+pending_suppression -> UNDETERMINED (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 crash_on_tick -> EXECUTION_FAILURE (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 hang_on_long_tick -> EXECUTION_FAILURE (1 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 syntax_error -> EXECUTION_FAILURE (16 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 slow_cycle_by_cycle -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 log_stamp_off_by_one -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 latency_extra_cycle -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 presc_change_resets_acc -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 count_writable -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 ctrl_reserved_bits_stored -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 rc_also_w1c -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 shadow_no_commit_on_enable -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 immediate_no_counter_load -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C1 compare_event_on_wrap -> ADHERES (4 assignments)",
+      "pass": true
+    },
+    {
+      "name": "C3 no implementation without an S9 violation is ever called VIOLATES",
+      "pass": true
+    },
+    {
+      "name": "C4 ctl:indep_correct ADHERES",
+      "pass": true
+    },
+    {
+      "name": "C4 ctl:wrong_alternative ADHERES",
+      "pass": true
+    },
+    {
+      "name": "C4 ctl:adopt_regress ADHERES",
+      "pass": true
+    },
+    {
+      "name": "C4 ctl:lookup_conventional ADHERES",
+      "pass": true
+    },
+    {
+      "name": "G0 design stage0a (128 blocks, every block's described suites verified)",
+      "pass": true
+    },
+    {
+      "name": "G0b stage0a: every arm sees every assignment equally often",
+      "pass": true
+    },
+    {
+      "name": "G1 stage0a mock manip_ok: verdict FAIL (mock), criteria met = True",
+      "pass": true
+    },
+    {
+      "name": "G1 stage0a mock manip_customer_less_important: verdict FAIL (mock), criteria met = False",
+      "pass": true
+    },
+    {
+      "name": "G1 stage0a mock manip_checked_not_separated: verdict FAIL (mock), criteria met = False",
+      "pass": true
+    },
+    {
+      "name": "G1 stage0a mock manip_parse_failures: verdict FAIL (mock), criteria met = False",
+      "pass": true
+    },
+    {
+      "name": "G2 design stage0b",
+      "pass": true
+    },
+    {
+      "name": "G2b grade refuses model code without a sandbox preflight (exit 7)",
+      "pass": true
+    },
+    {
+      "name": "G3 grade stage0b (sandboxed instrument + described suites)",
+      "pass": true
+    },
+    {
+      "name": "G4 mock 0b completions classified as constructed",
+      "pass": true
+    },
+    {
+      "name": "G5 truncated response recorded as unscorable execution failure with its reason",
+      "pass": true
+    },
+    {
+      "name": "G6 PLACEBO completions scored on all three described suites",
+      "pass": true
+    },
+    {
+      "name": "G7 stage0b gate FAILs on a partial mock run",
+      "pass": true
+    },
+    {
+      "name": "G8 gate passes with 6 unscorable and 60% adherence",
+      "pass": true
+    },
+    {
+      "name": "G9 gate stops with 7 unscorable",
+      "pass": true
+    },
+    {
+      "name": "G10 gate stops when adherence < 0.40",
+      "pass": true
+    },
+    {
+      "name": "G11 responses changed after grading -> controlled gate FAIL (exit 2)",
+      "pass": true
+    },
+    {
+      "name": "G12 a changed prompt is refused by run (exit 1, integrity)",
+      "pass": true
+    },
+    {
+      "name": "G12 a changed suite is refused by grade (exit 1, integrity)",
+      "pass": true
+    },
+    {
+      "name": "G12 a changed schedule is refused by analyze (exit 1, integrity)",
+      "pass": true
+    },
+    {
+      "name": "G12 a changed study is refused by run (exit 1, integrity)",
+      "pass": true
+    },
+    {
+      "name": "G13 billed mock fatal_api: exit status 3",
+      "pass": true
+    },
+    {
+      "name": "G13 billed mock always_retryable: exit status 4",
+      "pass": true
+    },
+    {
+      "name": "G13 billed mock one_row_retryable: exit status 5",
+      "pass": true
+    },
+    {
+      "name": "G13 billed mock wrong_model: exit status 6",
+      "pass": true
+    },
+    {
+      "name": "G14 analysis flags a returned model other than the preregistered one",
+      "pass": true
+    },
+    {
+      "name": "G13 billed mock ok: exit status 0",
+      "pass": true
+    },
+    {
+      "name": "G15 model identifier rule",
+      "pass": true
+    },
+    {
+      "name": "G16 thin rating sample \"empty\" -> controlled FAIL",
+      "pass": true
+    },
+    {
+      "name": "G16 thin rating sample \"one_each\" -> controlled FAIL",
+      "pass": true
+    },
+    {
+      "name": "G16 thin rating sample \"all_parse_failures\" -> controlled FAIL",
+      "pass": true
+    },
+    {
+      "name": "G16 thin rating sample \"missing_arm\" -> controlled FAIL",
+      "pass": true
+    },
+    {
+      "name": "G17 empty 0b sample -> controlled FAIL",
+      "pass": true
+    }
+  ]
+}

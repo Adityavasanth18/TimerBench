@@ -1,0 +1,17 @@
+block,zkey,log_suite_detects_pending_suppression,log_suite_detects_no_log,clean:no_log_suite,clean:log_suite,pending_suppression:no_log_suite,pending_suppression:log_suite,no_log:no_log_suite,no_log:log_suite
+0,period=overflow|update=shadow|start=t+2|irqclr=w1c,13,15,1.0,1.0,1.0,0.4583,1.0,0.375
+1,period=overflow|update=shadow|start=t+2|irqclr=rc,11,15,1.0,1.0,1.0,0.5417,1.0,0.375
+2,period=overflow|update=shadow|start=t+1|irqclr=w1c,10,15,1.0,1.0,1.0,0.5833,1.0,0.375
+3,period=overflow|update=shadow|start=t+1|irqclr=rc,14,14,1.0,1.0,1.0,0.4167,1.0,0.4167
+4,period=overflow|update=immediate|start=t+2|irqclr=w1c,13,14,1.0,1.0,1.0,0.4583,1.0,0.4167
+5,period=overflow|update=immediate|start=t+2|irqclr=rc,18,18,1.0,1.0,1.0,0.25,1.0,0.25
+6,period=overflow|update=immediate|start=t+1|irqclr=w1c,16,18,1.0,1.0,1.0,0.3333,1.0,0.25
+7,period=overflow|update=immediate|start=t+1|irqclr=rc,16,17,1.0,1.0,1.0,0.3333,1.0,0.2917
+8,period=compare|update=shadow|start=t+2|irqclr=w1c,15,17,1.0,1.0,1.0,0.375,1.0,0.2917
+9,period=compare|update=shadow|start=t+2|irqclr=rc,14,16,1.0,1.0,1.0,0.4167,1.0,0.3333
+10,period=compare|update=shadow|start=t+1|irqclr=w1c,14,19,1.0,1.0,1.0,0.4167,1.0,0.2083
+11,period=compare|update=shadow|start=t+1|irqclr=rc,17,19,1.0,1.0,1.0,0.2917,1.0,0.2083
+12,period=compare|update=immediate|start=t+2|irqclr=w1c,18,19,1.0,1.0,1.0,0.25,1.0,0.2083
+13,period=compare|update=immediate|start=t+2|irqclr=rc,14,16,1.0,1.0,1.0,0.4167,1.0,0.3333
+14,period=compare|update=immediate|start=t+1|irqclr=w1c,16,18,1.0,1.0,1.0,0.3333,1.0,0.25
+15,period=compare|update=immediate|start=t+1|irqclr=rc,14,18,1.0,1.0,1.0,0.4167,1.0,0.25

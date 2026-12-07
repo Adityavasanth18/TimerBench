@@ -1,0 +1,13 @@
+dataset,rule,decisions,false,defect_credited,abstain,correct_abstain,clean_abstention_rate
+cal,frozen,6160,0,23,84,2880,0.0063
+cal,vote>0.5,6160,0,18,209,2880,0.0312
+cal,none<=0.25,6160,0,8,287,2880,0.05
+cal,vote>none,6160,0,18,209,2880,0.0312
+eval,frozen,16880,0,113,516,8320,0.0187
+eval,vote>0.5,16880,0,76,765,8320,0.0375
+eval,none<=0.25,16880,0,53,856,8320,0.0437
+eval,vote>none,16880,0,76,765,8320,0.0375
+eval2,frozen,16880,0,130,468,8320,0.0125
+eval2,vote>0.5,16880,0,99,795,8320,0.0406
+eval2,none<=0.25,16880,0,63,916,8320,0.05
+eval2,vote>none,16880,0,99,795,8320,0.0406

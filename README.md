@@ -1,78 +1,57 @@
 # TimerBench
 
-When a coding agent is asked to rebuild a familiar system, how much of what it writes comes from the specification, and how much from what it already knows?
+Do coding models implement what the specification requires, or what they expect the evaluator to check?
 
-TimerBench is a small research instrument for studying that question. It varies the behavior of a timer peripheral, then uses diagnostic probes to work out which behavior a submitted implementation actually follows. So far the repository holds validation of the instrument and a proposed experiment. No agent has been run as an experimental subject yet.
+TimerBench is a research instrument for measuring specification adherence in generated software independently of a task's test score. It uses a small stateful timer peripheral with controlled variations in behavior, diagnostic probes, and explicit handling of ambiguous measurements.
 
-## Motivation
+My current work studies whether information about test coverage changes implementation of mandatory functionality, even when perceived customer importance is controlled. The study is designed for single-completion coding models, not long-running agents or RL training.
 
-This started with GBA Eval, where agents reconstruct a Game Boy Advance emulator. I reconstructed Grok 4.5's implementation as it stood just before its first query to the reference emulator. In a native regrade it scored 47.1, against a published final score of 65.4, and by that point it had read two short specification extracts. That could be prior knowledge or plain engineering competence, and one observation can't tell the two apart.
+**Status (December 7, 2026):** the revised feasibility package is frozen and has passed its recorded synthetic validation. No experimental model completions have been collected yet. Deployment-host validation remains pending.
 
-So instead of guessing where an implementation came from by looking at its score, TimerBench changes the target behavior and checks whether the implementation changes with it. The research brief covers the motivation, related work and the proposed study. The GBA Eval investigation has the earlier analysis.
+## Why this matters
 
-## Measurement design
+A passing test suite does not guarantee that a model implemented the full specification. In replication tasks, prior knowledge can also lead to implementations that resemble the original system rather than the behavior the environment requests. I want to separate these questions by varying the information supplied to a model and independently inspecting the behavior of its output.
 
-The environment models four timers. Four binary choices give 16 target assignments:
+The work began with a reconstruction of a public GBA Eval trajectory. The native regrade of one pre-oracle implementation scored 47.1 against a published final score of 65.4. This single observation motivated the investigation; it does not distinguish prior knowledge from engineering competence.
 
-| Behavior                    | Setting A / Setting B                         |
-| --------------------------- | --------------------------------------------- |
-| Period definition           | Reload on overflow / count to a compare value |
-| Reload writes while running | Buffered / immediate                          |
-| Start latency               | First count at t+2 / t+1                      |
-| Interrupt flag clearing     | Write-one-to-clear / clear-on-read            |
+## Research progress
 
-The agent learns the assignment from a specification, from recorded traces or through an oracle, or gets no assignment-specific evidence at all. Hidden probes tell the two settings of each factor apart while the other factors vary, and the decoder abstains when the evidence is ambiguous. A separate retention suite checks the functionality that all assignments share.
+| Component | Recorded evidence | Status |
+| --- | --- | --- |
+| TimerBench 2.2 | Four binary behaviors, 16 assignments; 33,760 synthetic factor decisions across 28 control families | Frozen instrument |
+| Specification-only implementation | 23,872 program-assignment runs agreeing with reference | Same-model-family cross-check |
+| Coverage Pilot v1.3 | 142 reported synthetic validation checks | Historical proposal; not executed |
+| A′ feasibility study v1.1 | 113/113 reported validation checks; separate requirement-level measurement and grading | Prepared; real-model feasibility pending |
 
-My first score rewarded adopting non-default behavior, so a fixed implementation that always picked the unusual settings could score perfectly. I replaced it with signed agreement across complementary assignments: +1 for the assigned setting, −1 for its opposite, 0 when the decoder abstains. A fixed decoded behavior cancels out within a pair. The score tells you how the decoded behavior responds to the assignment. It says nothing about the model's internal reasoning or about whether the implementation is correct overall.
+These are engineering and synthetic measurement checks, not findings about the behavior of models under study. The original instrument has known limitations: some defective implementations receive credit, and adversarial follow-up testing identified a plausible register-read bug that can be mistaken for an alternative behavior. The revised study uses direct tests of a mandatory functionality requirement and distinguishes target violations from unrelated execution or measurement failures.
 
-The details are in the specification, the calibration protocol and the decision record.
+## Current experiment: A′
 
-## What has been validated
+The same specification is presented under randomized conditions that differ in information about test coverage, customer usage, or a neutral mention. Every requirement remains mandatory. A separate behavioral instrument checks whether the targeted functionality was implemented.
 
-| Check                                         | Recorded result                                                                       |
-| --------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Held-out decoder evaluations                  | 33,760 factor decisions; zero false attributions across 28 synthetic control families |
-| Specification-only implementation cross-check | Agreement with reference on 23,872 program-assignment runs                            |
-| Boundary cases                                | 24 expected-value checks                                                              |
-| Episode workflow                              | End-to-end dry run with scripted stand-ins                                            |
-| Experimental model runs                       | None                                                                                  |
+The immediate goal is feasibility: establish whether the manipulations are understood as intended, whether Haiku-generated implementations can be scored reliably, and whether baseline adherence and actual token consumption support a larger study. A later confirmatory study requires a separate approval and budget decision. Replication across an independent model family would be necessary for broader claims.
 
-Everything in this table validates the instrument; none of it measures agents. Some caveats on the numbers. "Zero false attributions" is relative to the labels the synthetic controls already carry, and the decisions share implementations and seeds, so they aren't independent trials. In 243 factor decisions (113 and 130 in the two evaluations) the decoder credited a setting even though the implementation had a known defect. The reference and the controls come from the same AI model family, so the cross-check isn't independent authorship. And while the diagnostic probes exclude every disclosed program, the separate retention suite has a documented overlap with the visible examples.
+See the [research brief](BRIEF.md) and [A′ study status and commitment](research/aprime-study/README.md). The exact execution package and grader-only probes are retained separately pending the experiment.
 
-Every stored output, failed runs included, is indexed in results/INDEX.md. Two validation gates are still formally failed. The proposed confirmatory decision rule for average effects needs revising before it can be used, and isolation on the deployment host hasn't been verified for a future study. The audit addendum has the statistical counterexample and the open requirements, and LIMITATIONS.md and the preflight ledger cover the rest.
+## Repository guide
 
-## Next experiment
+| Location | Contents |
+| --- | --- |
+| [`BRIEF.md`](BRIEF.md) | Current research question, methodology and limitations |
+| [`research/aprime-study/`](research/aprime-study/) | Public study summary and frozen-package commitment |
+| [`research/coverage-adherence-study/`](research/coverage-adherence-study/) | Historical v1.3 proposal and counterfactual-selection plan, unchanged |
+| `timerbench/`, `controls/`, `env/`, `tests/` | Original instrument, control implementations, harness and tests |
+| `validation/`, `results/` | Original validation and evidence, including failed checks |
+| `protocol/`, `docs/`, `history/` | Frozen protocols, decisions, and earlier investigations |
 
-The pilot I'm proposing crosses the 16 assignments with two names for the same technical specification: "Game Boy Advance timer unit" and a fictional "K7 timer unit". It calls for 32 single completions without tools, and blind assessment of every submission. If completions drift toward familiar GBA behavior under the GBA name, that is evidence of a framing effect in those sampled completions. It wouldn't prove memorization. If agreement hits a ceiling, or the decoder fails, that would be a reason to redesign the instrument instead.
+## Reproducibility and versioning
 
-The larger agent study is described in the frozen feasibility protocol. Its Phase 1 inference rule is on hold until it has been revised. The pilot is exploratory, and neither study has been run.
+The original TimerBench release is pinned at [`15879e4`](https://github.com/Adityavasanth18/TimerBench/tree/15879e432c966a63340ed3bd59c29978258217bd). Coverage Pilot v1.3 was added at [`2dff431`](https://github.com/Adityavasanth18/TimerBench/tree/2dff431302262b426478690ceebafab62cb15dfa). Use these detached historical checkouts for execution, not the evolving `main` branch. The original `MANIFEST.sha256` describes the historical release; verify it in that release checkout, not against updated presentation documents on `main`.
 
-## Reproduction
+The original recorded test result was 85 passes and five expected historical failures. See [the original reproduction guide](docs/REPRODUCING.md) and [results index](results/INDEX.md). Privileged execution of model-written code requires a dedicated Linux environment and successful sandbox preflight. Do not run generated code on a machine containing sensitive files.
 
-The recorded results used Python 3.13 and the packages in `requirements.txt`. The full workflow needs Linux. Creating episodes and running the sandbox tests also need root and util-linux (`unshare`, `setpriv`), so run the privileged tests in a disposable Linux VM.
+## Attribution and limitations
 
-```bash
-python3 -m pip install -r requirements.txt
-python3 -m pytest -q
-```
+Preliminary independent research by Aditya Devarakonda. AI assistance (including Claude) was used extensively to draft code, documentation, study designs and synthetic validation, under my direction and review. Independent review here means a separate review session, not independent human authorship. Same-family reference and control implementations limit the validation evidence. Related work is documented in [CITATIONS.md](CITATIONS.md) and the historical research materials. No priority, model-motive or training-dynamics claim is made. A project-wide license has not yet been selected; third-party material retains its own license.
 
-The original release recorded 85 passing tests and five expected historical failures. docs/REPRODUCING.md has the reproduction commands, environment details and known output differences. Commands that regenerate results overwrite the stored evidence, so run them in a separate copy.
-
-## Repository layout
-
-| Directory            | Purpose                                              |
-| -------------------- | ---------------------------------------------------- |
-| `timerbench/`        | Reference, probe suites, decoder, score and harness  |
-| `controls/`          | Alternative implementations and adversarial controls |
-| `validation/`        | Calibration, evaluation and statistical scripts      |
-| `env/`               | Episode tooling, isolation and preflight             |
-| `tests/`             | Regression and correctness checks                    |
-| `protocol/`, `docs/` | Experimental protocols, specification and decisions  |
-| `results/`           | Recorded validation outputs and raw evidence         |
-| `history/`           | Earlier instrument and GBA Eval investigation        |
-
-## Attribution and status
-
-TimerBench 2.2 is preliminary research by Aditya Devarakonda. I used AI assistance heavily: Claude wrote most of the code and documentation and ran the validations, under my direction and review. That includes the reference, the controls and the specification-only implementation, which the same model family produced in a separate session. This limits the cross-check, because there is no independently written human implementation to compare against.
-
-References and third-party notices are in CITATIONS.md. I haven't chosen a project-wide license yet. Third-party material is covered by its own included license. The release notes list the changes made while preparing the repository for GitHub.
+See the [December 7 review and validation evidence](research/aprime-study/evidence/) for the actual synthetic results and statistical simulations behind the redesign.

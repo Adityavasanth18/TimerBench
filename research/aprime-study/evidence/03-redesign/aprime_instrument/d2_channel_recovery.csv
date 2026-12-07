@@ -1,0 +1,9 @@
+impl,true_update,channel,result,n
+S10_read_shows_buffer,immediate,count,correct,64
+S10_read_shows_buffer,immediate,readback,correct,64
+S10_read_shows_buffer,shadow,count,correct,64
+S10_read_shows_buffer,shadow,readback,OPPOSITE,64
+clean,immediate,count,correct,64
+clean,immediate,readback,correct,64
+clean,shadow,count,correct,64
+clean,shadow,readback,correct,64
